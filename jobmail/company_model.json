@@ -1,0 +1,33 @@
+{
+  "features": [
+    "same_core",
+    "covered_a",
+    "covered_b",
+    "first_word",
+    "missing_rare_a",
+    "missing_rare_b",
+    "whole_jw",
+    "cut_off",
+    "same_words",
+    "number_conflict",
+    "shared_words"
+  ],
+  "weights": [
+    5.95247,
+    5.382199,
+    1.337093,
+    2.67012,
+    1.803858,
+    -1.285645,
+    1.720097,
+    1.641371,
+    2.045607,
+    -0.394453,
+    2.07327
+  ],
+  "bias": -8.660969,
+  "auto": 0.82,
+  "review": 0.277,
+  "trained_on": "FinanceDatabase，练习题那一半",
+  "names": 47648
+}

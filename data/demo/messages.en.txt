@@ -1,0 +1,38 @@
+# 演示邮箱用的英文邮件。和练习邮件、考试邮件都不一样。格式：主题 || 正文（ | 表示换行）
+
+[applied]
+{company}: application for {role} registered || Hi {name}, | | We've registered your application for the {role} opening at {company}. | A recruiter will have a look at it within ten working days. | | Thanks for choosing us, | {company} Talent Team
+Your {company} application || Dear {name}, | | We are glad to tell you that your application for {role} came through without problems. | If your profile suits the team, you will hear from one of our recruiters. | | Kind regards, | {company} Recruiting
+Thank you, {name} || Hello {name}, | | Thanks for applying for {role}. | The team at {company} is going through all applications now and will write to you either way. | | Best, | People Team, {company}
+Application {role} - confirmation || Dear applicant, | | {company} has received your documents for the position of {role}. | Please keep this message for your records. | | Recruitment Office
+
+[assessment]
+Online test for {role} at {company} || Hi {name}, | | Your application got through the first screening, well done! | Now we'd like you to sit an online test. It has 25 questions and a time limit of 45 minutes. | Please finish it by {date}. | | {company} Recruiting
+{company} - technical exercise || Hi {name}, | | Before we meet, we ask everyone to solve a small technical exercise for the {role} role. | You'll find the instructions in the attachment. Send your answers back within five days. | | Regards, | {recruiter}
+Assessment for your {company} application || Dear {name}, | | Please complete the skills assessment for {role} before {date}. | You can only open the test once, so set aside an hour. | | {company} Talent Acquisition
+
+[interview]
+Talking about the {role} role || Hi {name}, | | I looked at your profile and would love to talk to you about the {role} role at {company}. | Could we do a video call on {date} at {time}? | | Best, | {recruiter}
+{company} interview on {date} || Dear {name}, | | We would like to meet you for an interview about the {role} position. | It is planned for {date} at {time} and will take around 50 minutes. You will speak with our data lead. | | {company} Recruiting
+Next round at {company} || Hi {name}, | | Good news, the team wants to see you again! | The next conversation about {role} will be with the department head. Which afternoon suits you next week? | | Cheers, | {recruiter}
+Re: your application for {role} || Hello {name}, | | Thanks for your quick reply. Let's speak on {date} at {time}; I will send the Teams link shortly before. | | {recruiter} | {company}
+
+[offer]
+{company} would like you to join || Dear {name}, | | After the last round we all agreed: we want you on board as {role}. | The contract with your salary and starting date is attached. Please send back the signed copy by {date}. | | Congratulations! | {recruiter}, {company}
+Job offer: {role} || Hi {name}, | | I am delighted to offer you the {role} job at {company}. | We can start you on {date}. Have a look at the terms and tell me if you have any questions. | | {recruiter}
+
+[rejection]
+{role} at {company}: our decision || Dear {name}, | | Thank you for the interest you showed in {company}. | We had many good applications for {role} and we have decided to go ahead with someone else. | We wish you all the best for the future. | | {company} Recruiting
+Your application for {role} || Hi {name}, | | Thanks for taking the time to apply to {company}. | Sadly we can't move you forward for the {role} position. Other applicants had more experience in this field. | Please feel free to apply for other roles. | | Best wishes, | {company} Talent Team
+Update from {company} || Dear {name}, | | We have finished our selection for {role}. I'm sorry to tell you that you were not chosen this time. | We will keep your details and let you know when something new comes up. | | Kind regards, | {recruiter}
+{company} - {role} vacancy || Dear applicant, | | The {role} vacancy at {company} has been filled, so we will not continue with your application. | Thank you for your patience. | | Human Resources
+
+[other]
+Your weekly jobs: 18 new matches || {role} - Kuala Lumpur | Data Operations Executive - Penang | Unsubscribe from these alerts at any time.
+Statement ready || Your bank statement for this month is ready to view. | Log in to the app to download it.
+Reminder: group assignment || Hi, | please upload your part of the report before {date}. We still need the charts. | Thanks!
+Is your resume ready for 2027? || Read our seven rules for a resume that gets noticed. | Share this article with a friend.
+Your ride receipt || You paid RM 14.50 for your trip on {date}. | Thanks for travelling with us.
+New login to your account || We noticed a new sign-in from Chrome on a Mac. | If this was you, you can ignore this message.
+Tickets for Saturday || Hi {name}, | I got two tickets for the concert on Saturday. Want to come along?
+Data Science Meetup: talks announced || This month we have two talks about recommender systems. | Free entry, register before {date}.

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>求职邮件助手</title>
+<style>
+:root{--bg:#f6f6f4;--card:#fff;--ink:#191919;--soft:#666;--line:#e3e2de;--main:#257de0;--mark:#fff1b8;--sel:#e8f1fd;--bar:#257de0;--track:#eceae6}
+@media (prefers-color-scheme:dark){:root{--bg:#111;--card:#191919;--ink:#efefef;--soft:#9c9c9c;--line:#2e2e2e;--main:#338ced;--mark:#5a4a10;--sel:#17304d;--bar:#338ced;--track:#2a2a2a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+header{position:sticky;top:0;z-index:2;background:var(--card);border-bottom:1px solid var(--line);padding:10px 20px;display:flex;gap:6px 18px;align-items:center;flex-wrap:wrap}
+h1{font-size:16px;margin:0 8px 0 0}
+nav{display:flex;gap:4px}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:8px;padding:5px 12px;cursor:pointer}
+button:hover{border-color:var(--main)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--main);outline-offset:2px}
+button[aria-pressed=true],nav button[aria-current=page]{background:var(--sel);border-color:var(--main)}
+button.go{background:var(--main);border-color:var(--main);color:#fff;font-weight:600}
+main{max-width:1080px;margin:20px auto;padding:0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:start}
+@media (max-width:820px){.two{grid-template-columns:1fr}}
+.soft{color:var(--soft);font-size:13px}
+.mail{white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0 0;max-height:60vh;overflow:auto}
+mark{background:var(--mark);color:inherit;border-radius:3px;padding:1px 2px}
+h2{font-size:15px;margin:0 0 8px}
+.row{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 14px}
+label.pick{display:flex;gap:8px;align-items:flex-start;padding:7px 10px;border:1px solid var(--line);border-radius:8px;margin:6px 0;cursor:pointer}
+label.pick:has(input:checked){border-color:var(--main);background:var(--sel)}
+input[type=text],input[type=search],select{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 10px;width:100%}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--soft);font-size:13px}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr.open:hover{background:var(--sel);cursor:pointer}
+.scroll{overflow-x:auto}
+.bar{display:grid;grid-template-columns:7em 1fr 7.5em;gap:12px;align-items:center;margin:9px 0}
+.bar i{display:block;height:18px;border-radius:0 4px 4px 0;background:var(--bar);min-width:2px}
+.bar span:last-child{font-variant-numeric:tabular-nums}
+.stack>*+*{margin-top:16px}
+dialog{border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);max-width:640px;width:calc(100% - 32px)}
+dialog::backdrop{background:#0006}
+#say{min-height:1.6em}
+</style>
+</head>
+<body>
+<header>
+  <h1>求职邮件助手</h1>
+  <nav id="nav"></nav>
+  <span style="flex:1"></span>
+  <button id="pick">导入文件</button><input id="file" type="file" accept=".csv,.mbox,.eml" hidden>
+  <span id="say" class="soft" role="status"></span>
+</header>
+<main id="main"></main>
+<dialog id="box"></dialog>
+<script>
+"use strict";
+// 邮件内容都用 textContent 放进网页，不会被当成 HTML 执行
+const $ = (tag, props = {}, ...kids) => {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) k in n && k !== "list" ? (n[k] = v) : n.setAttribute(k, v);
+  n.append(...kids.filter(k => k !== null && k !== undefined));
+  return n;
+};
+const api = async (path, body, raw) => {
+  const r = await fetch(path, body === undefined ? {} : {method: "POST", headers: raw ? {} : {"content-type": "application/json"}, body: raw ? body : JSON.stringify(body)});
+  const out = await r.json();
+  if (!r.ok) throw new Error(typeof out.detail === "string" ? out.detail : "出错了");
+  return out;
+};
+const say = t => { document.getElementById("say").textContent = t; };
+const main = document.getElementById("main"), box = document.getElementById("box");
+const NAMES = {applied: "已投递", assessment: "笔试/测评", interview: "面试", offer: "录用", rejection: "被拒", other: "其他", todo: "没投", withdrawn: "已放弃"};
+const ACTORS = {model: "模型", human: "你", import: "申请表"};
+const LABELS = ["applied", "assessment", "interview", "offer", "rejection", "other"];
+const day = t => t ? t.slice(0, 10) : "";
+let view = "review", waiting = [], chosen = null;
+
+const PAGES = {review: "待确认", board: "看板", report: "漏斗"};
+function nav() {
+  document.getElementById("nav").replaceChildren(...Object.entries(PAGES).map(([k, name]) =>
+    $("button", {onclick: () => show(k), "aria-current": k === view ? "page" : "false"}, k === "review" ? `${name}（${waiting.length}）` : name)));
+}
+async function show(k) {
+  view = k;
+  waiting = await api("/api/reviews");
+  nav();
+  await ({review: showReview, board: showBoard, report: showReport})[k]();
+}
+
+// ---------------------------------------------------------------- 待确认
+function highlight(text, reason) {
+  // 去掉空白再找，因为原文里可能有换行
+  const flat = s => s.normalize("NFKC").replace(/\s+/g, "");
+  const want = flat(reason || "");
+  if (want.length < 4) return [text];
+  const place = [];
+  let all = "";
+  [...text].forEach((c, i, a) => { const f = flat(c); for (const x of f) { place.push(i); all += x; } });
+  const at = all.indexOf(want);
+  if (at < 0) return [text];
+  const chars = [...text], from = place[at], to = place[at + want.length - 1] + 1;
+  return [chars.slice(0, from).join(""), $("mark", {}, chars.slice(from, to).join("")), chars.slice(to).join("")];
+}
+async function showReview() {
+  const all = await api("/api/board");
+  if (!waiting.length) {
+    main.replaceChildren($("div", {className: "card"}, $("h2", {}, "没有要确认的邮件"), $("p", {className: "soft"}, "导入邮箱以后，模型拿不准的邮件会出现在这里。")));
+    return;
+  }
+  const r = waiting[0];
+  chosen = r.label;
+  const labels = $("div", {className: "row", role: "group", "aria-label": "类别"});
+  const draw = () => labels.replaceChildren(...LABELS.map((k, i) =>
+    $("button", {type: "button", "aria-pressed": String(k === chosen), onclick: () => { chosen = k; draw(); }}, `${i + 1} ${NAMES[k]}`)));
+  draw();
+  const company = $("input", {type: "text", value: r.company_guess, "aria-label": "公司", placeholder: "公司"});
+  const role = $("input", {type: "text", value: r.role_guess, "aria-label": "岗位", placeholder: "岗位"});
+  const others = all.filter(a => !r.candidates.some(c => c.id === a.id)).sort((a, b) => a.company.localeCompare(b.company, "zh"));
+  const pick = $("select", {"aria-label": "别的申请", onchange: () => { target.querySelector("input[value=pick]").checked = true; }},
+    ...others.map(a => $("option", {value: a.id}, `${a.company} · ${a.role || "没有写岗位"}`)));
+  const target = $("div", {},
+    ...r.candidates.map((c, i) => $("label", {className: "pick"}, $("input", {type: "radio", name: "to", value: c.id, checked: i === 0 && !r.suggest_new}),
+      $("span", {}, `${c.company} · ${c.role || "没有写岗位"}`, $("br"), $("span", {className: "soft"}, "现在：" + NAMES[c.status])))),
+    others.length ? $("label", {className: "pick"}, $("input", {type: "radio", name: "to", value: "pick"}), $("span", {style: "flex:1;min-width:0"}, "已有的其他申请", pick)) : null,
+    $("label", {className: "pick"}, $("input", {type: "radio", name: "to", value: "new", checked: r.suggest_new}),
+      $("span", {style: "flex:1"}, "新的申请", $("div", {style: "display:grid;gap:6px;margin-top:6px"}, company, role))));
+  const send = async () => {
+    const to = target.querySelector("input[name=to]:checked").value;
+    const body = {label: chosen};
+    if (chosen !== "other") to === "new" ? Object.assign(body, {company: company.value, role: role.value}) : (body.application_id = Number(to === "pick" ? pick.value : to));
+    try { await api(`/api/reviews/${r.id}`, body); say("已记录"); await show("review"); } catch (e) { say(e.message); }
+  };
+  main.replaceChildren($("div", {className: "two"},
+    $("section", {className: "card"},
+      $("div", {className: "soft"}, `${day(r.sent_at)}　${r.sender}`), $("h2", {style: "font-size:17px;margin:4px 0"}, r.subject || "（没有主题）"),
+      $("div", {className: "mail"}, ...highlight(r.body, r.reason))),
+    $("section", {className: "card"},
+      $("p", {className: "soft", style: "margin-top:0"}, `为什么问你：${r.why}。模型的建议是“${NAMES[r.label]}”，把握 ${Math.round(r.confidence * 100)}%。黄色是它最看重的一句。`),
+      $("h2", {}, "这封邮件是什么？"), labels, $("h2", {}, "是哪个申请？"), target,
+      $("div", {className: "row", style: "margin:14px 0 0"}, $("button", {className: "go", onclick: send}, "确认"), $("span", {className: "soft", style: "align-self:center"}, "按数字键选类别，按回车确认")))));
+  document.onkeydown = e => {
+    if (view !== "review" || box.open || e.target.matches("input[type=text],input[type=search],select")) return;
+    if (e.key >= "1" && e.key <= "6") { chosen = LABELS[e.key - 1]; draw(); }
+    if (e.key === "Enter" && !e.target.matches("button")) { e.preventDefault(); send(); }
+  };
+}
+
+// ---------------------------------------------------------------- 看板
+async function showBoard() {
+  const rows = await api("/api/board");
+  let status = "", text = "";
+  const count = k => rows.filter(r => r.status === k).length;
+  const chips = $("div", {className: "row"}), body = $("tbody");
+  const search = $("input", {type: "search", placeholder: "找公司或岗位", "aria-label": "找公司或岗位", style: "max-width:260px", oninput: e => { text = e.target.value.toLowerCase(); draw(); }});
+  const draw = () => {
+    chips.replaceChildren(...[["", `全部 ${rows.length}`], ...["todo", "applied", "assessment", "interview", "offer", "rejection", "withdrawn"].filter(count).map(k => [k, `${NAMES[k]} ${count(k)}`])]
+      .map(([k, name]) => $("button", {"aria-pressed": String(status === k), onclick: () => { status = k; draw(); }}, name)), search);
+    const seen = rows.filter(r => (!status || r.status === status) && `${r.company} ${r.role}`.toLowerCase().includes(text));
+    body.replaceChildren(...seen.map(r => $("tr", {className: "open", tabIndex: 0, onclick: () => history(r), onkeydown: e => { if (e.key === "Enter") history(r); }},
+      $("td", {}, r.company), $("td", {}, r.role), $("td", {}, NAMES[r.status]), $("td", {}, day(r.last_at)), $("td", {className: "n"}, r.days_quiet ?? ""), $("td", {}, r.channel))));
+    if (!seen.length) body.replaceChildren($("tr", {}, $("td", {colSpan: 6, className: "soft"}, rows.length ? "没有符合的申请" : "还没有申请。先导入申请表（.csv）或邮箱（.mbox）")));
+  };
+  draw();
+  main.replaceChildren($("section", {className: "card"}, chips, $("div", {className: "scroll"}, $("table", {},
+    $("thead", {}, $("tr", {}, ...["公司", "岗位", "状态", "最近进展"].map(t => $("th", {}, t)), $("th", {className: "n"}, "几天没消息"), $("th", {}, "渠道"))), body))));
+}
+async function history(r) {
+  const items = await api(`/api/history/${r.id}`);
+  box.replaceChildren($("h2", {}, `${r.company} · ${r.role}`), $("p", {className: "soft"}, "状态是由下面这些记录算出来的。撤销以后会重新计算。"),
+    $("div", {className: "scroll"}, $("table", {}, $("tbody", {}, ...items.map(e => $("tr", {style: e.undone ? "opacity:.5;text-decoration:line-through" : ""},
+      $("td", {}, day(e.happened_at)), $("td", {}, NAMES[e.type]), $("td", {}, e.subject || "", $("div", {className: "soft"}, `${ACTORS[e.actor]}记录`)),
+      $("td", {}, e.undone ? "已撤销" : $("button", {onclick: async () => { await api(`/api/undo/${e.id}`, {}); box.close(); say("已撤销"); showBoard(); }}, "撤销"))))))),
+    $("div", {className: "row", style: "margin:14px 0 0"}, $("button", {onclick: () => box.close()}, "关闭")));
+  box.showModal();
+}
+
+// ---------------------------------------------------------------- 漏斗
+async function showReport() {
+  const r = await api("/api/report"), pct = x => Math.round((x || 0) * 100) + "%";
+  const table = (heads, rows) => $("div", {className: "scroll"}, $("table", {}, $("thead", {}, $("tr", {}, ...heads.map((h, i) => $("th", {className: i ? "n" : ""}, h)))),
+    $("tbody", {}, ...rows.map(row => $("tr", {}, ...row.map((c, i) => $("td", {className: i ? "n" : ""}, String(c ?? ""))))))));
+  main.replaceChildren($("div", {className: "stack"},
+    $("section", {className: "card"}, $("h2", {}, "投递以后，走到了哪一步"),
+      ...r.funnel.map(f => $("div", {className: "bar", title: `${f.stage}：${f.n || 0} 个，占投递的 ${pct(f.rate)}`}, $("span", {}, f.stage), $("div", {}, $("i", {style: `width:${100 * (f.rate || 0)}%`})), $("span", {}, `${f.n || 0}（${pct(f.rate)}）`))),
+      $("p", {className: "soft"}, "“走到过面试”的都算，不管现在是什么状态。")),
+    $("div", {className: "two"},
+      $("section", {className: "card"}, $("h2", {}, "一般等几天有回应"), table(["回应", "数量", "一般几天", "最长"], r.waiting.map(w => [NAMES[w.type], w.n, w.median_days, w.max_days]))),
+      $("section", {className: "card"}, $("h2", {}, "哪个渠道回应多"), table(["渠道", "投递", "有测评或面试", "比例"], r.channels.map(c => [c.channel, c.n, c.moved_on, pct(c.rate)])))),
+    $("section", {className: "card"}, $("h2", {}, `三十天没有消息：${r.quiet.length} 个`), r.quiet.length ? table(["公司 · 岗位", "状态", "最近进展", "天数"], r.quiet.map(q => [`${q.company} · ${q.role}`, NAMES[q.status], q.last_day, q.days])) : $("p", {className: "soft"}, "没有"))));
+}
+
+// ---------------------------------------------------------------- 导入
+const file = document.getElementById("file");
+document.getElementById("pick").onclick = () => file.click();
+file.onchange = async () => {
+  const f = file.files[0];
+  if (!f) return;
+  say(`正在读 ${f.name}……邮件多的话要等几分钟`);
+  try {
+    const out = await api(`/api/import?name=${encodeURIComponent(f.name)}`, f, true);
+    await show(f.name.endsWith(".csv") ? "board" : "review");
+    say(Object.entries(out).map(([k, v]) => `${k} ${v}`).join("，"));
+  } catch (e) { say(e.message); }
+  file.value = "";
+};
+show("review");
+</script>
+</body>
+</html>

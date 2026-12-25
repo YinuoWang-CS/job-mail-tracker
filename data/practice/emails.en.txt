@@ -1,0 +1,254 @@
+# 英文练习邮件。格式：主题 || 句子 | *关键句* | 句子
+# 星号里的句子说明了这封邮件属于哪一类。{company} {role} {name} {date} {time} 会换成随机的内容。
+
+[applied]
+Thanks for your application to {company} || Hi {name}, | *Thanks for applying for the {role} role at {company}.* | *We have received your application and will be in touch once we've had a chance to review it.* | Best, | The {company} Team
+Your application for {role} || Dear {name}, | *Your application has been submitted successfully.* | You can log in to your candidate profile at any time to check the status.
+Application received || *This is an automatic message to confirm that we received your CV.* | *Due to the high volume of applicants, only shortlisted candidates will be contacted.*
+We got it! || Hey {name}! | *Got your application for {role}, thank you!* | *A real person will read it, usually inside two weeks.* | Have a great day
+{company}: application status || *Your application is currently under review by the hiring team.* | We appreciate your patience.
+{role} at {company} || Hello {name}, | *Thank you for your interest in {company} and for taking the time to send us your resume.* | *If your background matches what we are looking for, a recruiter will contact you to discuss next steps.* | Regards, | Talent Acquisition
+Confirmation of your job application || *We are writing to confirm that your application for {role} has been registered in our system.* | Your reference number is 40021.
+Your resume has been forwarded || *Your resume was sent to {company}.* | *The employer will reach out to you directly if they want to move ahead.* | Good luck with your search!
+Thanks for submitting your profile || Hi, | *We've added your profile to the {role} opening and shared it with the hiring manager.* | *I'll let you know as soon as I hear anything.* | Thanks, | Jess
+Application update || Dear candidate, | *We are still reviewing applications for the {role} position and yours is among them.* | *We expect to finish by the end of the month.* | Thank you for bearing with us.
+Referral submitted || Hi {name}, | *Your friend at {company} has referred you for {role} and your application is now in our system.* | *There is nothing else you need to do at this stage.*
+Your {company} application is complete || *You've successfully applied to {role}.* | You applied on {date}. | *Our recruiters will look at your qualifications and get back to you if there is a fit.*
+Thank you from {company} Careers || *We appreciate your interest in joining {company}.* | *Your application is being processed.* | Please do not reply to this email.
+Applied: {role} || *Your application was sent to {company}.* | {role}, Kuala Lumpur (Hybrid) | Applied on {date} | View similar jobs
+Re: {role} opening || Hi {name}, | *Thanks for sending over your CV, I've passed it to the team.* | *They're a bit slow this month but I will chase them.* | Cheers, | Marcus
+Internship programme: application received || Dear student, | *Thank you for applying to the {company} summer internship programme.* | *Applications close on {date}, and we will start screening after that.* | Kind regards, | Early Careers
+We're reviewing your application || Hello, | *Your application has moved to the review stage.* | *You will hear from us either way.* | {company} People Team
+Receipt of documents || *We acknowledge that your transcript and cover letter have arrived.* | *The selection committee will meet next month to go through all the files.*
+Your candidacy at {company} || Dear {name}, | *Your details are now with our recruitment department.* | *Should we wish to take your application further, we will get in touch by phone or email.*
+You applied with your {company} account || *We have your application for {role} (ID 88120).* | To withdraw it, sign in and open My Applications.
+Application submitted: next steps || Congratulations, you're all done! | *Your application for {role} is in.* | *What happens now: our team reads it, and if it looks promising we'll set up a first call.* | This normally takes 10 working days.
+Graduate programme 2027 || Hi {name}, | *Thanks for completing the online form for our graduate programme.* | *We screen on a rolling basis, so please keep an eye on your inbox.*
+{company} Talent Team || *Many thanks for your application.* | *It will be considered along with the others we receive, and you will be notified of the outcome.*
+Your application has been viewed || *{company} viewed your application for {role}.* | *They will contact you if they're interested.* | See who else is hiring
+Thanks for your patience || Hi {name}, | *Quick update: your application is still active and the panel has not made any decision yet.* | *I hope to have news for you in a week or so.* | Regards, | Aisha
+A note about your application || Hello, | *We've had an overwhelming response to the {role} advert, so shortlisting is taking longer than planned.* | *Your application remains in consideration.*
+Successful submission || *Submission successful.* | Position: {role} | Submitted: {date} {time} | *We will review your materials shortly.*
+Speculative application || Dear {name}, | *Thank you for your speculative application.* | *We have saved your details and will write to you if a suitable vacancy comes up.*
+{role} (contract) || Hi, | *Your CV is in the pile for the {role} contract and the client is going through them this week.* | *Will ping you when I know more.*
+Candidate portal registration and application || Welcome to the {company} careers portal. | *We have successfully received your application to the {role} vacancy.* | *All candidates will be assessed against the criteria in the job description.*
+Your application to {company} was received on {date} || Dear Ms Wang, | *We are pleased to confirm receipt of your application.* | *The review process may take up to four weeks.* | Yours sincerely, | Human Resources
+Status changed: In review || *The status of your application for {role} has changed to "In review".* | Log in to see details.
+Your data analyst application || Hey {name}, | *thanks for applying, we're reading everything ourselves so give us a few days!* | the {company} founders
+Application acknowledgment - Research Assistant || Dear applicant, | *I am writing to acknowledge your application for the research assistant post.* | *Shortlisted applicants will be informed by {date}.* | Prof. Lim
+We have forwarded your application || *Your application has been passed on to our Singapore office, who handle this position.* | *They'll come back to you if they need anything.*
+{company} application || Hi {name} | *we received your application via JobStreet* | *our HR will review and revert soon* | tq
+Your talent pool application || *Your application to join the {company} talent pool has been recorded.* | *When a matching role opens, we will consider you first.*
+Application for the {role} position || Good morning, | *This email confirms that you applied for {role}.* | *We aim to respond to every applicant within three weeks.* | HR Operations
+All set || *Your application is on its way to {company}.* | *We'll notify you when the employer takes action.* | The JobStreet team
+Background information || Hi {name}, | *Your application is now with the department head for a decision.* | Nothing is needed from your side. | Thanks again for your patience.
+
+[assessment]
+Online assessment for {role} || Hi {name}, | *As the next step, we'd like you to complete an online assessment.* | *The test takes about 60 minutes and must be finished by {date}.* | Good luck!
+Your {company} coding challenge || Hello {name}, | *You have been invited to take a coding test on HackerRank.* | *There are three questions and you have 90 minutes.* | *The link expires in 5 days.*
+Next step: SQL exercise || Hi, | Thanks for your application. | *Before we talk, please work through the attached SQL exercise and send back your answers.* | *It shouldn't take longer than two hours.* | Tom
+Invitation to complete a numerical reasoning test || Dear candidate, | *We would like you to take a numerical and verbal reasoning test.* | *Please use a computer with a stable internet connection.* | *You have until {date} {time} to finish.*
+{company} take-home assignment || Hey {name}, | We enjoyed reading your CV. | *Here's a small take-home task: build a dashboard from the dataset attached.* | *Send us your work by Friday.* | Questions welcome.
+Action needed: complete your assessment || *You still have an outstanding assessment for {role}.* | *Please complete it before {date}, otherwise your application will be withdrawn.*
+Reminder: your test expires tomorrow || *This is a reminder that your Codility test expires in 24 hours.* | *Click the button below to start.*
+Pre-recorded video questions || Hi {name}, | *Please record your answers to five short questions using HireVue.* | *You can do this at any time before {date}.* | No live interviewer will be present.
+Personality questionnaire || Dear {name}, | *As part of our selection process, we ask all applicants to fill in a personality questionnaire.* | *There are no right or wrong answers.* | It takes around 15 minutes.
+Case study for the {role} role || Hi {name}, | *Attached is the case study we would like you to prepare.* | *Please submit a short slide deck by {date}.* | Best regards, | Priya
+Technical test link || *Your personal test link is below.* | *Once you start, the timer cannot be paused.* | *Any programming language is fine.* | If you have technical problems, contact support.
+Welcome to the {company} games || Hi, | *To get to know you better, we'd like you to play a set of short online games that measure how you think.* | *Set aside 25 quiet minutes.*
+{role}: written test on {date} || Dear applicant, | *You are invited to sit a written test at our office on {date} at {time}.* | *Bring your ID card and a pen.* | HR Department
+Let's see your skills || Hey {name}, | *We'd love to see how you code, so here's a challenge from our team.* | *Push your solution to a private repo and invite us.* | *Take up to a week.*
+English proficiency test || Dear {name}, | *All shortlisted applicants must take an English test before moving on.* | *Your test window opens on {date} and closes three days later.*
+CodeSignal invite || *{company} has invited you to the General Coding Framework on CodeSignal.* | *You will have 70 minutes to solve 4 tasks.* | *The session is proctored, so have your webcam ready.*
+Assessment centre preparation task || Hello {name}, | *Ahead of the next stage, please complete the online exercises listed below.* | *Your results will decide whether you go through to the final round.*
+Data task || Hi {name}, | *Could you spend an hour or two on this data cleaning task and send us the notebook?* | *We'll look at how you explain your choices, not only the final number.* | Thanks, Ben
+Your assessment results are pending || *We noticed that you started the assessment but did not finish it.* | *You can resume where you left off until {date}.*
+Cognitive ability test || Dear candidate, | *Congratulations on passing the CV screening.* | *You are now invited to a cognitive ability test provided by SHL.* | *Please finish both parts in one sitting.*
+Homework for {role} || hi {name}, | *we have a little homework for you :)* | *write a function that parses these logs and tell us what you find* | *no rush, by next monday is fine*
+Situational judgement test || *The next part of the process is a situational judgement test.* | *You will read some workplace scenarios and choose the best response.* | *It is untimed, but most people take 30 minutes.*
+Technical screening questionnaire || Hello, | *Please answer the ten technical questions in the form below.* | *We will review your answers before deciding on the next step.*
+Your proctored exam is scheduled || *Your exam for {role} is booked for {date} at {time}.* | *Please sign in 15 minutes early to verify your identity.* | *The exam lasts 2 hours.*
+Extension granted || Hi {name}, | No problem at all. | *I've extended the deadline of your online test to {date}.* | *The same link will still work.*
+Portfolio exercise || Dear {name}, | *We ask every designer and analyst we consider to redesign one of our reports.* | *You'll find the brief in the attachment, and we need your version back by {date}.*
+TestGorilla assessment from {company} || *{company} would like you to take a skills assessment.* | *It has 4 parts: Excel, SQL, attention to detail and problem solving.* | Start assessment
+Please complete before the interview || Hi {name}, | *We need you to finish the online aptitude test first.* | *Only candidates who pass will be asked to an interview.* | Regards, Recruitment
+Coding exercise follow-up || Hello {name}, | *Just checking whether you had a chance to start the coding exercise we sent last week.* | *We'd need your submission by {date}.*
+{company} hiring challenge || *You're in! Your hackathon-style hiring challenge starts on {date}.* | *All problems will unlock at {time} and you'll have three hours.* | *Top performers will be fast-tracked.*
+Machine learning assignment || Dear {name}, | *Please find the machine learning assignment attached.* | *You are expected to train a model and write a one-page summary.* | *Deadline: {date}.*
+Skills check || *Thanks for applying; next up is a 20-minute skills check.* | *Pick a quiet moment before Sunday.*
+Typing and Excel test || Good afternoon, | *You are required to do a typing and Excel test online.* | *Your score must be at least 70% to continue.* | Admin
+AI interview invitation || Hi {name}, | *Your next step is an AI interview, which you can take at any time on your laptop.* | *The system will ask you questions and record your replies.* | *Complete it within 72 hours.*
+Karat interview practice and test || *You'll solve programming problems in our online editor for about an hour.* | *Your code will be scored automatically.* | *Pick any language you like.*
+Logic test || *We kindly ask you to complete the logic test under the following link.* | *You have one attempt.* | Many thanks and good luck, | {company} Recruiting
+Work sample || Hi {name}, | *For the final comparison between candidates we ask for a work sample.* | *Please write a 500-word analysis of the attached sales figures.* | *We pay a small fee for your time.*
+Second round: online exam || *You passed the first round, and the second is an online exam covering statistics and probability.* | *Calculators are allowed.* | *The exam platform will be open from {date}.*
+Tech test instructions || Hello {name}, | *Clone the repo, fix the failing tests and open a pull request.* | *We think it takes 3 hours at most.* | Feel free to ask if the brief is unclear.
+Kindly complete the pre-employment test || Dear {name}, | *Kindly complete the pre-employment test within 3 days of receiving this email.* | *Failure to do so will be treated as a withdrawal.* | Thank you.
+
+[interview]
+Interview invitation: {role} || Hi {name}, | *We'd like to invite you to an interview for the {role} position.* | *Are you free on {date} at {time}?* | Best, | Claire
+Let's talk! || Hey {name}, | *Your profile looks great and I'd love to have a quick chat about the role.* | *Pick a slot that works for you here.* | Looking forward to it!
+Phone screen with {company} || Hi {name}, | *I'd like to set up a 20-minute phone call to learn more about you.* | *Which number should I ring, and when are you around this week?*
+Your interview is confirmed || *This is to confirm your interview on {date} at {time}.* | *You will meet Daniel Tan, Head of Data, on Microsoft Teams.* | The meeting link is below.
+Second round || Hello {name}, | *The team really enjoyed meeting you, and we'd like you to come back for a second conversation.* | *This time you'll meet two of our engineers.* | Let me know which day suits.
+Rescheduling our call || Hi {name}, | *So sorry, something came up, could we move our interview to {date}?* | *Same time and same link.* | Apologies for the hassle.
+Final stage with our CEO || Dear {name}, | *You have reached the final stage, a 30-minute meeting with our CEO.* | *My assistant will be in touch to find a time.*
+Invitation to visit our office || Dear Ms Wang, | *We would be delighted to welcome you to our office for an interview on {date}.* | *Please report to the reception on level 12.* | *The meeting will last about an hour.*
+Coffee chat? || Hi {name}, | *Would you be up for an informal coffee chat with me and the hiring manager next week?* | *Nothing to prepare, we just want to get to know you.*
+Interview reminder || *Reminder: you have an interview with {company} tomorrow at {time}.* | *Please join the Zoom call five minutes early.*
+Availability for a technical discussion || Hi, | *The next stage is a technical discussion with a senior analyst.* | *Could you send me three time slots when you're available?* | Thanks
+{company} x {name}: intro call || *{company} has invited you to a video meeting.* | When: {date} {time} | *Agenda: introductions, your background, questions about the role.* | Join with Google Meet
+Panel interview on {date} || Dear {name}, | *Your panel interview will take place on {date}.* | *The panel consists of three people from the analytics department.* | *Please be ready to present a project you are proud of.*
+Next step in your application || Good news, {name}! | *We'd like to speak with you in person.* | *Please book a time with me using the calendar link.* | Speak soon, | Hana
+Meeting the team || Hi {name}, | *We want you to meet the rest of the team before we decide.* | *How does {date} look for you?* | It will be about two hours including lunch.
+Zoom details for our conversation || Hi {name}, | *Here are the Zoom details for our conversation on {date}.* | Meeting ID: 882 1190 233 | *Talk to you then!*
+Request for interview || Dear applicant, | *After reviewing your documents, the committee wishes to interview you.* | *Kindly confirm your attendance by replying to this email.* | HR Department
+Shortlisted for {role} || Dear {name}, | *Your name is on our shortlist.* | *We will conduct interviews on {date} and your slot is {time}.* | Please bring original certificates.
+Recruiter call || hi {name}! | *are you free for a call this afternoon or tomorrow morning?* | *want to walk you through the {role} role and hear what you're after* | cheers
+Changing your interview format || Dear {name}, | *Please note that your interview will now be held online instead of at our office.* | *Date and time stay the same.* | We'll send you a link soon.
+Assessment passed: interview || Hi {name}, | Well done on the test! | *You scored well, so we want to go ahead with a face-to-face interview.* | *Can you come in on {date}?*
+Interview with the hiring manager || Hello, | *Our hiring manager would like to talk to you about your experience with SQL.* | *Expect a 45-minute video call.* | *Please choose a slot before Thursday.*
+Following up on our chat || Hi {name}, | It was lovely to talk to you yesterday. | *I'd like to put you in front of our director for a longer discussion.* | *Is Wednesday at {time} OK?*
+Superday invitation || Dear {name}, | *Congratulations, you've been selected to attend our Superday on {date}.* | *You will have four back-to-back interviews with different teams.* | Travel costs are covered.
+{role}: could we speak? || Hi {name}, | I came across your application this morning. | *I'd be keen to speak with you for 15 minutes.* | *What's the best time to reach you?*
+Your interview schedule || *Please find your interview schedule below.* | {time} - Meeting with HR | *After that you'll speak with the engineering lead.* | Dress code is smart casual.
+Interview time confirmed || Hi {name}, | *Great, let's go with {date} at {time}.* | *I've sent a calendar invite with the call link.* | See you then!
+Walk-in interview || *You're welcome to attend our walk-in interview this Saturday from 10am to 4pm.* | *Bring two copies of your resume.* | Venue: Menara Sunway, Level 5
+Follow-up questions || Dear {name}, | *The board would like to meet you once more to discuss a few open points.* | *We suggest a short video call early next week.*
+Interview slot expired || Hi {name}, | *We haven't received your reply about an interview time.* | *If you're still interested, please choose a new slot today.*
+Technical interview prep guide || Hello {name}, | *Your technical interview is coming up on {date}, and we want you to feel prepared.* | *You'll be asked to write code live with one of our engineers.* | See the tips below.
+Interview at our Penang plant || Dear {name}, | *We would like to arrange an interview at our Penang plant.* | *A driver can pick you up from the airport.* | *Please tell us your preferred date.*
+Quick question || Hey {name}, | *are you around for a short call with our founder on {date}?* | *she wants to hear about your thesis* | thanks!
+First-round interview for {role} || Dear {name}, | Thank you for applying. | *We are impressed by your background and wish to proceed to a first-round interview.* | *It will be conducted in English over Teams.*
+Your upcoming conversation with {company} || *We're looking forward to speaking with you on {date}.* | *Your interviewers are Mei Ling (Data) and Arjun (Product).* | If you need any adjustments, let us know.
+Interview (postponed) || Dear {name}, | *Due to a public holiday, the interview planned for {date} has been postponed.* | *We will propose a new date shortly.* | Sorry for any inconvenience.
+Can we meet on {date}? || Hi {name}, | *Our lead data scientist has a free hour on {date} and would like to meet you.* | *Does {time} work?*
+Presentation round || Hello {name}, | *For the next round, you will present your case study to the team and answer their questions.* | *The session is booked for {date} from {time}.* | Good luck!
+Culture fit conversation || Hi {name}, | *The last thing we'd like to do is a relaxed conversation with people from other teams.* | *It's thirty minutes, by video.* | *Any day next week works on our side.*
+Virtual interview link || *Click here to join your virtual interview.* | *The interviewer will let you in at {time}.* | Please test your camera and microphone beforehand.
+
+[offer]
+Your offer from {company} || Dear {name}, | *We are delighted to offer you the position of {role}.* | *Your monthly salary will be RM 5,500.* | *Please sign and return the attached letter by {date}.* | Welcome aboard!
+Good news! || Hi {name}, | *I'm so happy to tell you that you got the job!* | *The formal paperwork will follow tomorrow.* | Congratulations!
+Employment contract || Dear {name}, | *Please find attached your employment contract.* | *We need a signed version back before the end of the week.* | *Your first day of work is {date}.*
+Offer letter - {role} || Dear Ms Wang, | *Further to your recent interviews, we are pleased to make you an offer of employment.* | *This offer is valid until {date}.* | Yours sincerely
+Welcome to {company}! || *We can't wait for you to join us on {date}.* | *Before you start, please fill in the onboarding forms.* | *HR will set up your laptop and account.*
+Verbal offer follow-up || Hi {name}, | Great speaking just now. | *As discussed, we'd like you to join as {role} with a base of SGD 6,000.* | *The written offer will come through DocuSign this afternoon.*
+Congratulations, {name} || *After careful consideration, the team has unanimously decided to hire you.* | *Let us know if you accept.* | We'd be thrilled to have you.
+Internship offer || Dear {name}, | *We would like to offer you a six-month internship starting {date}.* | *The allowance is RM 1,500 per month.* | *Reply to this email to accept.*
+Compensation details || Hi {name}, | *Here is the breakdown of the package we are offering you: base salary, annual bonus and stock options.* | *Take a few days to think it over.*
+Please sign: {company} employment agreement || *{company} has sent you an employment agreement to review and sign.* | *This document expires on {date}.* | Review document
+Revised offer || Hi {name}, | *We've managed to raise the base salary to the number you asked for.* | *An updated letter is attached.* | *I really hope you'll accept now.*
+Conditional offer || Dear {name}, | *We are pleased to extend a conditional offer, subject to reference and background checks.* | *Please send us the names of two referees.*
+Your start date || Hello {name}, | *We're confirming {date} as your start date.* | *Please bring your passport and bank details on your first morning.* | *Your buddy will meet you at reception.*
+You're hired! || hey {name}, | *we all loved you and want you on the team* | *can you start in january?* | *will send the contract over tonight*
+Appointment letter || Dear {name}, | *We have the pleasure of appointing you as {role} with effect from {date}.* | *There is a probation period of three months.* | Please acknowledge by signing below.
+Graduate programme offer || Dear {name}, | *Congratulations on securing a place on our graduate programme!* | *You will rotate through three departments in two years.* | *Please accept your place online by {date}.*
+We'd love to have you || Hi {name}, | *The role is yours if you want it.* | *Give me a call when you've had a chance to look at the terms.* | Lena
+Pre-boarding || Dear new joiner, | *Thank you for accepting our offer.* | *We now need a copy of your degree certificate and your visa.* | *Your medical check-up is booked for {date}.*
+Offer deadline || Hi {name}, | *Just a reminder that our offer expires on {date}.* | *If you need more time to decide, please tell me.*
+Return offer from {company} || Dear {name}, | *Following your internship, we're excited to offer you a full-time position.* | *You'd join the same team next summer.*
+Job offer and relocation || Dear {name}, | *We are offering you the {role} job in our Singapore office.* | *The company will pay for your flights and the first month's housing.* | *We will also apply for your work pass.*
+Outcome of your interview || Dear {name}, | *We are pleased to inform you that you have been successful.* | *Your appointment is subject to approval by the university.* | Congratulations.
+Signing bonus || Hi {name}, | *On top of the base pay, we're adding a sign-on bonus of 5,000.* | *The full offer is in the PDF.* | *We need your answer by the end of the week.*
+Letter of intent || Dear {name}, | *This letter sets out our intention to employ you as {role}.* | *A full contract will be issued once your documents are verified.*
+Decision on your application || Hi {name}, | *It's a yes from us!* | *We'd like you to start as soon as your visa is ready.* | *My colleague will email you the details of your pay and benefits.*
+Your benefits and onboarding || *Your onboarding starts on {date}.* | *You'll get your employee ID, health insurance card and laptop on day one.* | We look forward to working with you.
+Accepting our offer || Dear {name}, | *We have received your signed contract, thank you.* | *Everything is now in place for you to join us on {date}.*
+Offer call || Hi {name}, | *I have an offer for you!* | *Shall I call you at {time} to go through the numbers?* | Best, | Farah
+Salary proposal for {role} || Dear {name}, | *Based on your experience, we propose an annual salary of 72,000 with 18 days of leave.* | *If you agree, we will prepare the contract.*
+You've been selected for {role} || *Out of 300 applicants, you are our first choice for the position.* | *Attached you will find the terms of employment.* | *Kindly confirm by {date}.*
+PhD position offer || Dear {name}, | *On behalf of the department, I am glad to offer you the funded PhD position.* | *The stipend is fixed for three years.* | *Please let me know your decision within two weeks.*
+Part-time job confirmation || Hi {name}, | *You're confirmed for the part-time analyst role, 20 hours a week.* | *First shift is on {date}.* | See you soon!
+Next steps after your acceptance || Hello {name}, | *We're really glad you said yes.* | *Payroll will contact you to collect your tax and bank information.*
+Joining {company}: documents needed || Dear {name}, | *To complete your hiring, please upload your ID, photo and signed offer letter.* | *Your joining date is {date}.*
+Contract renewal and conversion || Dear {name}, | *We'd like to convert your contract into a permanent position.* | *The new terms are in the attached letter.* | *Please countersign it.*
+The team wants you || Hi {name}, | *Everyone who met you gave a thumbs up, so I'm making it official: we want to hire you.* | *What would it take to get you on board?*
+Employment visa and offer || Dear {name}, | *Attached are your signed offer letter and the forms for your employment pass.* | *Processing takes about three weeks, after which you can begin work.*
+Your new role || Hi {name}, | *Congratulations on your new role as {role}!* | *Your manager, Kelvin, will email you before your first day.*
+Formal offer from {company} HR || *We hereby offer you employment on the terms below.* | Position: {role} | *Commencement: {date}* | *Notice period: one month*
+Job offer: please respond || Dear {name}, | *We have not yet heard back about the job offer we sent on {date}.* | *Would you still like to join us?* | *We'll hold the position until Friday.*
+
+[rejection]
+Update on your application || Dear {name}, | Thank you for applying to {company}. | *Unfortunately, we will not be moving forward with your application at this time.* | We wish you all the best.
+Your application for {role} || Hi {name}, | *After careful consideration, we have decided to proceed with other candidates.* | *This was not an easy decision.* | We hope you'll apply again.
+Thank you for interviewing with us || Dear {name}, | It was a pleasure to meet you. | *We've decided to offer the job to someone with more industry experience.* | Thank you for your time.
+{role} position || Dear applicant, | *We regret to inform you that you have not been shortlisted.* | *The competition was very strong this year.*
+A decision on your application || Hello {name}, | I know waiting is hard, so I'll be direct. | *It's a no for this role, I'm sorry.* | *We needed someone who has already led a team.*
+Position closed || Hi {name}, | *The {role} position has been cancelled due to a change in our budget.* | *We are therefore closing all applications.* | Sorry for the bad news.
+Application outcome || *Your application was not successful on this occasion.* | *We are unable to give individual feedback because of the number of applicants.*
+Following your assessment || Hi {name}, | Thanks for completing the test. | *Your score did not meet the level we require, so we won't be taking your application further.* | A new application is possible next year.
+{company} recruitment || Dear {name}, | *We've filled this vacancy internally.* | *We will keep your CV on file for a year in case something else comes up.* | Kind regards
+Not this time || Hey {name}, | *We loved talking to you but we've gone with another person.* | *Honestly it was very close.* | Let's stay in touch!
+Re: {role} || Hi {name}, | *The client has decided not to proceed with your profile.* | *They felt your experience was a bit too junior.* | I'll look for something else for you.
+Regarding your application to {company} || Dear candidate, | *Your qualifications do not match our current requirements.* | *Hence we cannot consider you for this post.* | We appreciate your interest.
+Visa sponsorship || Hello {name}, | *We're unable to sponsor work visas, which means we can't take your application any further.* | We wish you success.
+Outcome of final interview || Dear {name}, | The panel was impressed with your presentation. | *However, another candidate was a stronger fit for what we need right now.* | *I'm sorry to disappoint you.*
+Hiring freeze || Hi {name}, | *We've had to pause all hiring, so we can't continue with your process.* | *I hope we can pick this up again next year.*
+Your application status: Not selected || *The status of your application has changed to "Not selected".* | See other openings at {company}.
+Internship application result || Dear student, | *We received more than 2,000 applications for 15 places and we're sorry to say you were not chosen.* | Please don't be discouraged.
+Thank you for your interest in {company} || Hi {name}, | *We've reviewed your background and don't think there's a match at the moment.* | Keep an eye on our careers page.
+We've made our decision || Dear {name}, | *The role has now been offered to and accepted by another applicant.* | *We will not be continuing with the remaining interviews.* | Thank you for your understanding.
+Withdrawal of application || *As we did not receive your completed test by the deadline, your application has been closed.* | You can reapply in the next season.
+Job no longer available || *The job you applied for, {role}, is no longer available.* | *The employer has stopped accepting applicants.* | Browse similar jobs
+Feedback from {company} || Hi {name}, | *Sadly the answer is no this time.* | *The team wanted deeper experience with cloud platforms.* | I really enjoyed our conversation and wish you luck.
+Application {role} - result || Dear Ms Wang, | *We must inform you that your application could not be considered.* | *Please do not see this as a judgement of your abilities.* | Sincerely, | HR
+Sorry || hi {name}, sorry for the slow reply. | *we ended up hiring a friend of the team, so the spot is gone* | good luck out there!
+Your candidacy || Dear {name}, | *We will not be inviting you to the next round.* | *Many strong candidates applied and we could only choose a few.*
+Update from the hiring team || Hello, | *You are no longer being considered for {role}.* | *We've moved ahead with applicants whose skills are closer to the job.* | Thanks again for applying.
+Selection results || Dear applicant, | *The selection process is complete, and we regret that your name is not on the list of successful candidates.* | We thank you for your participation.
+About the {role} job || Hi {name}, | *I'm afraid it's not good news.* | *They decided to look for someone based in the UK.* | Call me if you want to talk it through.
+Postponed recruitment || Dear {name}, | *The department has withdrawn this vacancy.* | *Your application will not be processed.* | Apologies for the inconvenience.
+After your interview on {date} || Dear {name}, | Thank you for coming in. | *On balance, we feel that your strengths would be better used elsewhere.* | *So we have to say no.* | All the best for the future.
+Application unsuccessful || *Unfortunately you have been unsuccessful in your application for {role}.* | You can request feedback within 7 days.
+{company} graduate programme || Hi {name}, | *We've finished screening and won't be asking you to continue.* | *Your answers didn't quite show the experience we look for.* | We know this is disappointing.
+Status update || Hi {name}, | *After a lot of discussion, we've chosen not to move ahead.* | *It came down to small differences between a few excellent people.* | Stay in touch.
+Vacancy filled || *Please note that this vacancy has been filled.* | *We therefore will not review further applications.* | Thank you.
+Your profile || Hello {name}, | *Your profile isn't what we are looking for at present.* | *We'd rather tell you now than keep you waiting.* | Best of luck
+End of process || Dear {name}, | *We are ending the recruitment process with you at this point.* | *The interviewers had concerns about your availability.* | Thank you for your efforts.
+Overqualified || Hi {name}, | *We think you'd get bored in this job, so we're going to pass.* | *It's really about the fit and not your skills.* | Thanks for thinking of us!
+Your PhD application || Dear {name}, | *I regret that I cannot offer you a place in my group.* | *All funded positions have been assigned.* | I wish you success with your other applications.
+No longer hiring for {role} || *We are no longer recruiting for {role}.* | *All pending applications have been declined automatically.* | Set up a job alert to hear about new roles.
+Thank you for applying || Dear {name}, | Thank you for your interest in the {role} opportunity. | *We have chosen to pursue applicants whose experience more closely fits our needs.* | *We cannot progress your application.*
+
+[other]
+12 new jobs match your search || Data Analyst, {company}, Kuala Lumpur | Junior Data Scientist, Shah Alam | See all jobs | Unsubscribe
+Your weekly job alert || New roles for "python sql" in Singapore | {role} at {company}, posted 2 days ago | Apply early to stand out | Manage your alerts
+Security code: 482913 || Use this code to verify your email address. | It expires in 10 minutes. | If you didn't request it, ignore this email.
+Reset your password || We received a request to reset the password for your {company} careers account. | Click the link below to choose a new one.
+How was your interview experience? || Hi {name}, | We'd love your feedback on our recruitment process. | The survey takes three minutes and is anonymous.
+5 tips to ace your next interview || Do your research, practise the STAR method and prepare questions. | Read more on our blog. | You are receiving this because you signed up for our newsletter.
+Exclusive webinar: how to pass coding tests || Join our free webinar on {date}. | Our coach will show you how to solve LeetCode problems faster. | Save your seat
+{role} opportunity in Singapore || Hi {name}, | I found your LinkedIn profile and think you'd be great for a role my client is hiring for. | Would you be open to hearing more? | Regards, Alan, Senior Recruiter
+You appeared in 9 searches this week || See who's looking at your profile. | Try Premium for free
+Career fair on campus || Dear students, | More than 40 employers will be at the Main Hall on {date}. | Bring your CV and dress smartly. | Career Centre
+Your receipt from Grab || Total RM 18.40 | Trip on {date} {time} | Thanks for riding with us
+Library notice: book due soon || The following item is due on {date}. | Renew online or return it to any counter.
+Thesis meeting on Thursday || Hi {name}, | Please send me your chapter 3 draft before our meeting. | We will go through the results table together. | Dr. Hana
+Your parcel is on its way || Your order has been shipped and will arrive on {date}. | Track your parcel
+Salary guide 2027 || Find out how much data professionals earn in Southeast Asia. | Download the free report.
+Complete your profile to get noticed || Your profile is 60% complete. | Add your skills and work history so recruiters can find you. | Update profile
+Invoice for July || Dear customer, | Your invoice is ready. | The amount of RM 89.00 will be charged to your card on {date}.
+{company} newsletter: life at our Penang office || Meet our people, see our new lab and read about our volunteering day. | Follow us on LinkedIn
+Someone viewed your profile || A recruiter from {company} looked at your profile. | See all viewers with Premium.
+We've updated our privacy policy || We're making some changes to how we handle candidate data. | The new policy takes effect on {date}. | You don't need to do anything.
+Course registration opens Monday || Please register for next semester's courses between {date} and the end of the week. | Late registration will be charged.
+Join our talent community || Not ready to apply? | Sign up to hear about events and openings at {company}. | Stay connected
+Lunch on Friday? || Hey, | A few of us are getting lunch after class on Friday, want to come? | We were thinking of that new Thai place.
+Limited offer: 50% off resume review || Get your resume checked by an expert. | Offer ends tonight. | Use code JOB50 at checkout.
+Your subscription will renew || Your monthly plan renews on {date} for USD 20. | You can cancel at any time in settings.
+Meeting notes || Hi all, | Notes from today's project meeting are attached. | Next meeting is {date} at {time}. | Please update your tasks before then.
+Verify your new account || Welcome to {company} Careers. | Please confirm your email address to finish creating your account. | After that you can search and apply for jobs.
+Recommended for you: {role} || Based on your activity, we think you'll like this job. | {company} is actively hiring. | Easy apply
+Mock interview service || Practise with real interviewers from Google and Meta. | Book your first mock interview for free.
+Event reminder: data meetup tonight || Doors open at 6.30pm. | Two talks, pizza and networking. | RSVP if you can no longer make it.
+Your saved job expires soon || The {role} job you saved closes on {date}. | You haven't applied yet. | Apply now
+Tenancy agreement || Hi {name}, | Attached is the tenancy agreement for the unit in Seri Kembangan. | Please check the dates and let me know if anything is wrong. | Mr Lee
+Bank statement available || Your e-statement for this month is now available. | Log in to online banking to view it.
+Request to connect || Hi {name}, I'm also a data student and would love to connect. | View profile
+Scholarship briefing || Dear all, | There will be a briefing about scholarships on {date}. | Attendance is optional.
+{company} is hiring! || We're growing fast and have 30 open roles. | Check out our careers page and tell your friends.
+Assignment 2 marks released || Marks for assignment 2 are now on the portal. | See me in office hours if you have questions about your score.
+Update your job preferences || Tell us what kind of work you want and we'll send better matches. | It only takes a minute.
+Candidate privacy notice || This notice explains how {company} stores the data of people who apply for jobs. | Your data will be deleted after 12 months.
+Flight booking confirmation || Your booking is confirmed. | Kuala Lumpur to Beijing, {date}. | Please arrive at the airport early.

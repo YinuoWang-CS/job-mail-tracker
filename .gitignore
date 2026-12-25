@@ -1,0 +1,15 @@
+# 模型文件太大，运行 scripts/get_model.py 下载
+models/
+# 公开数据，运行 scripts/get_data.py 下载
+data/external/
+# 你自己的数据：数据库、邮箱、申请表。绝对不要上传
+*.db
+*.db-journal
+*.mbox
+*.eml
+/demo/
+/private/
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store

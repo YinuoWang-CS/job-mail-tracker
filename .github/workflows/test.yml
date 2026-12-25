@@ -1,0 +1,26 @@
+name: 测试
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements-dev.txt
+      # 模型 118 MB，下载一次以后存起来
+      - uses: actions/cache@v6
+        with:
+          path: models
+          key: e5-small-${{ hashFiles('scripts/get_model.py') }}
+      - run: python scripts/get_model.py
+      - run: python -m pytest -q
+      - name: 从头到尾的考试
+        run: python benchmarks/end_to_end.py

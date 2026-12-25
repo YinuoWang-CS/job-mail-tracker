@@ -1,0 +1,9 @@
+# 使用工具需要的
+numpy==2.5.5
+onnxruntime==1.23.2     # 再新的版本没有 Intel Mac 的安装包
+tokenizers==0.22.1
+rapidfuzz==4.0.1
+fastapi==0.168.4
+uvicorn==0.58.0
+# 重新训练需要的
+scikit-learn==1.10.0

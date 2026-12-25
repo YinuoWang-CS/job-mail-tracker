@@ -1,0 +1,17 @@
+# 英文邮件里常见的客套话和页脚。随机加进练习邮件，让模型习惯又长又啰嗦的真实邮件。
+{company} is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.
+Please do not reply to this message. Replies to this address are not monitored.
+This email and any attachments are confidential and intended solely for the addressee.
+You are receiving this email because you have a candidate account with {company}.
+Follow us on LinkedIn to learn more about life at {company}.
+If you have any questions, please contact our recruitment team at careers@example.com.
+We hope this message finds you well.
+Founded in 2009, {company} serves customers in more than 30 countries.
+Thank you again for the time and effort you have put into this process.
+{company}, 12 Jalan Teknologi, 43300 Seri Kembangan, Malaysia
+To protect your personal data, never share your password with anyone.
+Kind regards, {name}, Talent Acquisition Partner, {company}
+Sent from my iPhone
+View this email in your browser
+Our office will be closed on public holidays, so replies may take longer than usual.
+Visit our careers page to read stories from our employees.

@@ -1,0 +1,44 @@
+考卷,编号,正确答案,模型的答案,把握,自动处理,模型看重的一句
+A,9,已投递,其他,0.57,否,"If you do not hear from us within 30 days, please assume that you have not been shortlisted on this occasion."
+A,15,笔试/测评,其他,0.51,否,"Harborline Bank has asked you to sit the following: Verify Interactive (numerical), OPQ32."
+A,21,笔试/测评,其他,0.58,否,All applicants for Content Data Editor sit an English proficiency check and a typing check.
+A,22,笔试/测评,其他,0.65,否,You have 4 tests to finish for Tallowmere Insurance
+A,23,笔试/测评,其他,0.51,否,"The session covers logic puzzles, circuits basics and C programming."
+A,24,笔试/测评,其他,0.57,否,"Here is the puzzle we give to everyone: 50k rows of player sessions, one messy column."
+A,26,面试,其他,0.61,否,A new event has been scheduled.
+A,27,面试,其他,0.46,否,"You will sit down with two managers, join a group discussion and have lunch with last year's graduates."
+A,33,面试,其他,0.5,否,Next is a one hour deep dive with two of our engineers.
+A,38,录用,其他,0.58,否,"Further to our meeting, we are happy to appoint you as IT Support Executive with a monthly pay of RM 4,800 and a three month probation."
+A,44,录用,其他,0.63,否,Let us know by 31 January if you will take it.
+A,47,录用,其他,0.32,否,"Hello Yinuo, the editors have made up their minds and it is you."
+A,48,录用,其他,0.77,是,The updated letter is attached and replaces the one from Monday.
+A,49,被拒,其他,0.3,否,It was close.
+A,52,被拒,其他,0.6,否,The panel has met and I am sorry to say you were not among those shortlisted for the above post.
+A,54,被拒,笔试/测评,0.78,是,"Your score was below the level we need for Backend Developer, so we are closing your file."
+A,56,被拒,其他,0.48,否,Having reviewed your file we do not feel there is a match with our present requirements.
+A,58,被拒,已投递,0.33,否,Please be informed that management has selected an internal staff member.
+A,63,其他,被拒,0.49,否,Unfortunately that is normal.
+A,67,其他,笔试/测评,0.55,否,"'Three, plus an online test."
+A,68,其他,笔试/测评,0.47,否,Decisions take 15 working days.
+A,74,已投递,其他,0.42,否,"您应聘的“信息科技岗”已登记成功,回执编号 20261221-0457。"
+A,77,已投递,其他,0.35,否,"嗨艺诺,数据运营实习生这个岗我们还在招,你的作品集也一起存好了。"
+A,89,笔试/测评,其他,0.7,否,"我们给每位同学都准备了同一份玩家日志,请找出第六周留存下降的原因,用 PPT 或者 notebook 都可以。"
+A,90,笔试/测评,其他,0.49,否,"因上次系统故障,您可以在 12 月 28 日 10:00 至 12:00 重新作答 Java 开发工程师的题目,之前的成绩作废。"
+A,95,笔试/测评,其他,0.51,否,"请阅读附件中的零售案例,写一份不超过五页的分析,1 月 3 日前上传系统。"
+A,96,笔试/测评,其他,0.32,否,普通话要求二甲以上。
+A,99,面试,其他,0.62,否,会议时间:2027/01/08 14:00-15:00
+A,101,面试,其他,0.44,否,邀您来厂里看看
+A,106,面试,其他,0.65,否,"您被分在第 3 组,1 月 9 日 13:30 开始,请提前十五分钟到场抽签。"
+A,121,被拒,其他,0.34,否,"你的题目做得很认真,之后有机会再合作呀。"
+A,125,被拒,笔试/测评,0.91,是,机考成绩
+A,131,被拒,其他,0.64,否,"你的分析结构清楚,但对客户业务的理解还不够深,我们就不安排后面的环节了,谢谢你花的时间。"
+A,135,其他,被拒,0.89,是,"很遗憾,没有人能一次成功。"
+A,141,其他,面试,0.27,否,"实验部分的表格要再清楚一点,周四下午三点来办公室当面说。"
+D,40,面试,已投递,0.59,否,"Hello, We are excited to invite you to an initial recruiter screening for the Internship position."
+D,68,其他,笔试/测评,0.23,否,A quick update: the SDE 2 role is on hold while we finish planning the next quarter.
+D,91,其他,笔试/测评,0.51,否,"本周更新 50 家公司的笔试真题与面经,点击链接免费领取。"
+D,102,录用,面试,0.35,否,"恭喜你通过面试,现向你发出正式 Offer,请在 10 月 14 日前接受。"
+D,105,其他,面试,0.42,否,"感谢你参加面试,现邀请你对此次面试做出评价。"
+D,111,笔试/测评,其他,0.49,否,在线测评邀请
+D,116,笔试/测评,其他,0.5,否,"本次测试邀请于2026年09月10日 周四 18:08生效,于2026年09月17日 周四 18:08失效。"
+D,118,面试,笔试/测评,0.37,否,"恭喜你通过线上笔试,我们诚挚邀请你参加业务初试。"

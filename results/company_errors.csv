@@ -1,0 +1,201 @@
+类型,有答案,分数,对不对,题目,正确答案,我的答案
+小名单答错,True,0.831740726052554,False,China LNG Group Limited,China HK Power Smart Energy Group Limited,"China Oil & Gas Group, Ltd."
+小名单答错,False,0.923595229751327,False,Beijing Enterprises Water Group Limited,Beijing Enterprises Water Group Limited,Beijing Enterprises Holdings Limited
+小名单答错,False,0.8744980633865875,False,Western Asset Premier Bond Fund,Western Asset Premier Bond Fund,Western Asset Inflation-Linked Opportunities & Income Fund
+小名单答错,False,0.8955464321446167,False,MASSIMO ZANETTI BEVERAGE GRO,MASSIMO ZANETTI BEVERAGE GRO,Massimo Group
+小名单答错,False,0.8282511729515142,False,"Shenzhen Kingsino Technology Co.,Ltd.","Shenzhen Kingsino Technology Co.,Ltd.","Shenzhen Phoenix Telecom Technology Co.,Ltd."
+小名单答错,False,0.9592428901809834,False,JPMorgan Claverhouse Investment Trust plc,JPMorgan Claverhouse Investment Trust plc,JPMorgan Mid Cap Investment Trust plc
+小名单答错,False,0.8252677828710487,False,Perpetual Energy Inc.,Perpetual Energy Inc.,Perpetual Resources Limited
+小名单答错,False,0.8408360097708845,False,"NIBEC Co., Ltd.","NIBEC Co., Ltd.",NIBE Limited
+小名单答错,False,0.9616257192888784,False,"China Tourism And Culture Investment Group Co., Ltd.","China Tourism And Culture Investment Group Co., Ltd.",China Investment and Finance Group Limited
+大名单答错,True,0.9907166386239729,False,Patriot One Technologies Inc,Xtract One Technologies Inc.,Patriot One Technologies
+大名单答错,True,0.9907166386239729,False,Blue Owl Capital Corporation,Owl Rock Capital Corporation,Blue Owl Capital Inc.
+大名单答错,True,0.9907166386239729,False,S&S Tech Corp,SMA Solar Technology AG,S&S Tech Corporation
+大名单答错,False,0.7948995146063546,False,Virtus Stone Harbor Emerging Markets Total Income Fund,Virtus Stone Harbor Emerging Markets Total Income Fund,Virtus Stone Harbor Emerging Markets Income Fund
+大名单没找到,True,0.05530546398801195,True,Hutchison Telecom.HongKong LtdR,Hutchison Telecommunications Hong Kong Holdings Limited,Hutchison Telecommunications Hong Kong Holdings Limited
+大名单没找到,True,0.050949209734740666,True,Tongcheng Travel Holdings Limited,Tongcheng-Elong Holdings Limited,Tongcheng-Elong Holdings Limited
+大名单没找到,True,0.047489477621629674,False,China LNG Group Limited,China HK Power Smart Energy Group Limited,China Health Group Inc.
+大名单没找到,True,0.036261205614857954,True,SEA LTD SEA ADS REPRESENTING OR,Sea Limited,Sea Limited
+大名单没找到,True,0.0332529607682726,True,"PELOTON INTE.A DL-,000025","Peloton Interactive, Inc.","Peloton Interactive, Inc."
+大名单没找到,True,0.03332238186761121,True,Quidel Corporation,QuidelOrtho Corporation,QuidelOrtho Corporation
+大名单没找到,True,0.051230006768362174,True,"iRhythm Technologies, Inc.",IRhythm Holdings Inc,IRhythm Holdings Inc
+大名单没找到,True,0.020552870454545073,True,Brockhaus Capital Management AG,Brockhaus Technologies AG,Brockhaus Technologies AG
+大名单没找到,True,0.004009505951960303,False,SuRo Capital Corp.,Neostellar Capital Corp.,Capital Limited
+大名单没找到,True,0.08715373888489857,False,ACS,"ACS, Actividades de Construccion y Servicios, S.A.",ACS Technologies Limited
+大名单没找到,True,0.00790351763797366,False,Cliffs Natural Resources Inc.,Cleveland-Cliffs Inc,"China Natural Resources, Inc."
+大名单没找到,True,0.019423687717050882,True,Jacobs Solutions Inc.,Jacobs Engineering Group Inc.,Jacobs Engineering Group Inc.
+大名单没找到,True,0.03797285045628163,True,Montea N.V.,Montea Comm. VA,Montea Comm. VA
+大名单没找到,True,0.035343442410735317,True,XPO Logistics Europe SA,"XPO, Inc.","XPO, Inc."
+大名单没找到,True,0.0428652200810407,True,Metso Oyj,Metso Outotec Oyj,Metso Outotec Oyj
+大名单没找到,True,0.0017067323450946008,False,Atresmedia Corp.d.Medio.d.Com.A,"Atresmedia Corporacion de Medios de Comunicacion, S.A.",D&C MEDIA CO LTD
+大名单没找到,True,0.437393309107427,False,Stockmann Oyj Abp,Lindex Group Oyj,STOCKMANN OYJ ABP-A
+大名单没找到,True,0.0007760417137959321,True,ETABLISSEMENTEN FRANZ COLRUYT N,Colruyt Group N.V.,Colruyt Group N.V.
+大名单没找到,True,0.0034786922982901728,True,tablissements Fr. Colruyt SA Ac,Colruyt Group N.V.,Etn. Fr. Colruyt NV
+大名单没找到,True,0.04324172107932193,True,Buzzi Spa,Buzzi Unicem S.p.A.,Buzzi Unicem S.p.A.
+大名单没找到,True,0.01627275826341309,True,Bca Pop. di Sondrio S.c.p.A. Az,Banca Popolare di Sondrio S.C.p.A.,Banca Popolare di Sondrio S.C.p.A.
+大名单没找到,True,0.007491561078213189,True,Cie d'Entreprises CFE - CFE SAA,Compagnie d'Entreprises CFE SA,Compagnie d'Entreprises CFE SA
+大名单没找到,True,0.017077897034979125,False,Koninklijke Vopak N.V.,Royal Vopak N.V.,Koninklijke KPN N.V.
+大名单没找到,True,0.02946812097100691,True,Orion Engineered Carbons S.A.,Orion S.A.,ORION Corp.
+大名单没找到,True,0.0368227185267544,True,Acerinox SA (CE Fab.Acero In.)A,"Acerinox, S.A.","Acerinox, S.A."
+大名单没找到,True,0.011208816483502802,False,Hellenic Exch.-Athens,Euronext Athens Holding S.A.,Hellenic Petroleum S.A.
+大名单没找到,True,0.008873275132381106,False,Hellenic Exchanges - Athens,Euronext Athens Holding S.A.,Hellenic Petroleum S.A.
+大名单没找到,True,0.06029237517721671,False,Financiere de l'Odet SA,Compagnie de l'Odet,Financiere de Tubize SA
+大名单没找到,True,0.9907166386239729,False,Patriot One Technologies Inc,Xtract One Technologies Inc.,Patriot One Technologies
+大名单没找到,True,0.06142850149083141,True,Asetek,Asetek A/S,Asetek A/S
+大名单没找到,True,0.04557304494737738,True,Richter Gedeon Vegye.Gyr NyrtNa,Richter Gedeon Vegyeszeti Gyar Nyilvanosan Mukodo Rt.,Richter Gedeon Vegyeszeti Gyar Nyilvanosan Mukodo Rt.
+大名单没找到,True,0.009827928037981772,True,Cie Financiere Richemont SA,Compagnie Financiere Richemont SA,Compagnie Financiere Richemont SA
+大名单没找到,True,0.03840476449800266,True,Aeroporto Gug.Marconi d.Bo.SpAA,Aeroporto Guglielmo Marconi di Bologna S.p.A.,Aeroporto Guglielmo Marconi di Bologna S.p.A.
+大名单没找到,True,0.000613570135841587,False,Constr. Aux. Ferroc. SA (CAF) A,"Construcciones y Auxiliar de Ferrocarriles, S.A.","Aux Electric Co., Ltd."
+大名单没找到,True,0.008778566703005291,False,MOL Hungarian Oil & Gas Plc,MOL Magyar Olaj- es Gazipari Nyilvanosan Mukodo Reszvenytarsasag,Global Oil & Gas Limited
+大名单没找到,True,0.0057832166668611166,True,MOL PLC MOL HUNGARIAN OIL AND G,MOL Magyar Olaj- es Gazipari Nyilvanosan Mukodo Reszvenytarsasag,MOL Magyar Olaj- es Gazipari Nyilvanosan Mukodo Reszvenytarsasag
+大名单没找到,True,0.012550774629548197,False,Voltatron AG,Voltabox AG,Volta Finance Limited
+大名单没找到,True,0.052550642981155006,True,Fomento Econom.Mexica.SAB D.CVR,"Fomento Economico Mexicano, S.A.B. de C.V.","Fomento Economico Mexicano, S.A.B. de C.V."
+大名单没找到,True,0.005928051428891118,False,D2 Lithium Corp.,Dajin Lithium Corp.,Lithium Corporation
+大名单没找到,True,0.07854076178762695,False,Pilot Gold Inc.,Liberty Gold Corp,Pilot Corporation
+大名单没找到,True,0.18276857278188985,False,Standard Life Investments Property Income Trust,Standard Lithium Ltd.,Standard Life plc
+大名单没找到,True,0.0005750610565399283,False,Unib.-Rod.-Westf.SE/WFD UR NV S,Unibail-Rodamco-Westfield SE,Royal Unibrew A S
+大名单没找到,True,0.05285450550149304,True,Instone,Instone Real Estate Group SE,Instone Real Estate Group SE
+大名单没找到,True,0.019290134056843263,False,People's Ins.Co.(Gr.) o.Ch.LtdR,The People's Insurance Company (Group) of China Limited,Peoples Ltd.
+大名单没找到,True,0.040637619876349076,False,China Cmnctns Construct.Co.LtdR,China Communications Construction Company Limited,China Construction Bank Corporation
+大名单没找到,True,0.03411473692055568,True,Doubleview Capital Corp.,Doubleview Gold Corp.,Doubleview Gold Corp.
+大名单没找到,True,0.9907166386239729,False,Blue Owl Capital Corporation,Owl Rock Capital Corporation,Blue Owl Capital Inc.
+大名单没找到,True,0.004027633152754927,False,"AD.BIOTECH.CORP. DL-,0001",Adaptive Biotechnologies Corp.,"BIOHITECH GLOBAL DL-,0001"
+大名单没找到,True,0.9907166386239729,False,S&S Tech Corp,SMA Solar Technology AG,S&S Tech Corporation
+大名单没找到,True,0.034937645390400805,False,"Maruwa Unyu Kikan Co.,Ltd.",AZ-COM Maruwa Holdings Inc.,"Maruwa Co., Ltd."
+大名单没找到,True,0.0015122286272884135,False,Fjordkraft Holding ASA,Elmera Group ASA,"TY Holdings Co., Ltd"
+大名单没找到,True,0.012652012803103598,True,21st Century Management Services Limited,Twentyfirst Century Management Services Limited,Twentyfirst Century Management Services Limited
+大名单没找到,True,0.37627859621584575,False,Tianjin Port Development HldgsR,Tianjin Port Development Holdings Limited,"Tianjin Port Co., Ltd."
+大名单没找到,True,0.11195746169211662,False,"GREE Holdings,Inc.","GREE, Inc.",Greenland Holdings Corporation Limited
+大名单没找到,True,0.019602877648755103,True,Barratt Redrow PLC,Barratt Developments plc,Barratt Developments plc
+大名单没找到,True,0.011157855503209338,True,3BB Internet Infrastructure Fund,Jasmine Broadband Internet Infrastructure Fund,Jasmine Broadband Internet Infrastructure Fund
+大名单没找到,True,0.4962049883659466,False,Expert System S.p.A.,Expert.ai S.p.A.,Expert Systems Holdings Limited
+大名单没找到,True,0.00302968006602075,False,Michael Page PLC,PageGroup plc,MICHAELS COS INC/THE
+大名单没找到,True,3.3889850617122895e-05,False,"NanoCarrier Co., Ltd.","NANO MRNA Co.,Ltd.","NANOCMS Co.,Ltd"
+大名单没找到,True,0.001162641670177662,False,Tanzanian Gold Corp.,Tarachi Gold Corp,New Gold Inc.
+大名单没找到,True,0.04048737730586887,True,Xunlei Ltd. R.Shs,Xunlei Limited,Xunlei Limited
+大名单没找到,True,0.015514797133721524,False,Savosolar Oyj,Summa Defence Oyj,Savola Group Company
+大名单没找到,True,0.0024568356780016757,False,Tenaz Energy Corp.,Altura Energy Inc.,Energy
+大名单没找到,True,0.003568831866842508,False,SIMEC Atlantis Energy Limited,Ampeak Energy Ltd.,Atlantis SE
+大名单没找到,True,0.0017602997324518556,False,Japan Exchange,"Osaka Securities Exchange Co., Ltd.",Exchange Income Corporation
+大名单没找到,True,0.028868284208710043,True,Caladrius Biosciences Inc.,"CALADRIUS BIOSC. DL-,001","CALADRIUS BIOSC. DL-,001"
+大名单没找到,True,0.013151953665027472,True,D-Market Electronic Services & Trading,D-Market Elektronik Hizmetler ve Ticaret A.S.,D-Market Elektronik Hizmetler ve Ticaret A.S.
+大名单没找到,True,0.00883833176402806,False,Maison Pommery & Associes,Vranken-Pommery Monopole Societe Anonyme,Maison Solutions Inc.
+大名单没找到,True,0.07406637983846509,False,AIC Resources Limited,AIC Mines Limited,AIC Inc.
+大名单没找到,True,0.032547544972358324,True,clearvise AG,Clearwise AG,Clearwise AG
+大名单没找到,True,0.05892918268478359,False,Alpha Bank S.A.,Alpha Services and Holdings S.A.,ALPHA Corporation
+大名单没找到,True,0.021791337310336955,False,Alpha Bank A.E. Nam.,Alpha Services and Holdings S.A.,ALPHA Corporation
+大名单没找到,True,0.03305950209592882,False,Adamas Trust Inc.,New York Mortgage Trust Inc. Re,"Adamas Pharmaceuticals, Inc."
+大名单没找到,True,0.005009877568021397,True,"Ahold Delhaize N.V., Konkinkl.A",Koninklijke Ahold Delhaize N.V.,Koninklijke Ahold Delhaize N.V.
+大名单没找到,True,0.0008211095290982836,False,ADVA Optical Networking SE,Adtran Networks SE,Asia Optical
+大名单没找到,True,0.0020094139151550236,False,AEP Plantations Plc,Anglo-Eastern Plantations Plc,United Plantations Berhad
+大名单没找到,True,0.001337121149978278,False,Agra Ventures Ltd.,AgraFlora Organics International Inc.,"Smart Ventures, Inc."
+大名单没找到,True,0.002194946188016862,False,Valterra Platinum,Anglo American Platinum Limited,The Platinum Group Public Company Limited
+大名单没找到,True,0.002194946188016862,False,Valterra Platinum Limited,Anglo American Platinum Limited,The Platinum Group Public Company Limited
+大名单没找到,True,0.0013077291213528487,False,Akwaaba Mining Ltd.,Castle Peak Mining Ltd.,Resource Mining Corporation Limited
+大名单没找到,True,0.03490452138173417,False,AMSC Asa,American Shipping Company ASA,ams AG
+大名单没找到,True,0.01552446539457297,True,"Riot Platforms, Inc.","Riot Blockchain, Inc.","Riot Blockchain, Inc."
+大名单没找到,True,0.007799308946628136,True,AREV NanoTec Brands Inc.,AREV Life Sciences Global Corp,AREV Life Sciences Global Corp
+大名单没找到,True,0.027830880689675513,False,Aris Gold Corporation,Aris Mining Corporation,Aris International Ltd
+大名单没找到,True,0.0014666160903555054,False,Askari Metals Limited,HIGHLAND METALS LIMITED,Energy Metals Limited
+大名单没找到,True,0.06687209144717762,False,Astral Limited,Astral Poly Technik Limited,Astral Foods Limited
+大名单没找到,True,0.03130421994004499,True,BRP Inc. Common Subordinate,BRP Inc.,BRP Inc.
+大名单没找到,True,0.03342587766696067,True,BAUER AG (SCHROBENHAUSEN) Inhab,BAUER Aktiengesellschaft,BAUER Aktiengesellschaft
+大名单没找到,True,0.01673572584598982,False,Badger Daylighting Ltd.,Badger Infrastructure Solutions Ltd.,"Badger Meter, Inc."
+大名单没找到,True,0.0021480142084715132,False,Baselode Energy Corp.,Geiger Energy Corporation,Energy
+大名单没找到,True,2.901894509908417e-05,False,Bevest ASA,KMC Properties ASA,Thai Beverage Public Company Limited
+大名单没找到,True,0.13618056880166055,False,Brookfield India RET,Brookfield India Real Estate T,Brookfield Corporation
+大名单没找到,True,0.005151337991007173,True,Santander Bank Polska S.A.,Erste Bank Polska S.A.,Erste Bank Polska S.A.
+大名单没找到,True,0.002307286637260438,True,Santander Bank Polska S.A. Inha,Erste Bank Polska S.A.,Erste Bank Polska S.A.
+大名单没找到,True,0.020114582293488163,False,BAJAJ MOBILITY AG,PIERER Mobility AG,Bajaj Auto Limited
+大名单没找到,True,0.016535499103199767,True,BMO Managed Portfolio Growth,CT Global Managed Portfolio Growth,CT Global Managed Portfolio Growth
+大名单没找到,True,0.008677668127572853,False,BrenX Ltd.,Brenmiller Energy Ltd,RenX Enterprises Corp.
+大名单没找到,True,0.06425369845947435,False,BRAHM VIRAT INDUSTRIES CORPORATION LIMITED,Virat Industries Limited,Bram Industries Ltd.
+大名单没找到,True,0.014988052048949534,False,Standard AVB Financial Corp.,Standard Uranium Ltd.,Standard Industries Limited
+大名单没找到,True,0.02702474563522277,False,Renegade Gold Inc.,Trillium Gold Mines Inc.,Renegade Exploration Limited
+大名单没找到,True,0.00457516169745513,True,CIA CERVECERIAS UNIDAS S.A. Acc,Compania Cervecerias Unidas S.A.,Compania Cervecerias Unidas S.A.
+大名单没找到,True,0.0011523612668367664,False,COPT Defense Properties,Corporate Office Properties Trust,Defense Metals Corp.
+大名单没找到,True,0.03477904472960002,False,Condor Energies Inc.,Condor Petroleum Inc.,CONDOR TECHNOLOGIES
+大名单没找到,True,0.06070856761571831,True,Cemex S.A.B. de C.V. Ct.Ptg.O.n,"CEMEX, S.A.B. de C.V.","CEMEX, S.A.B. de C.V."
+大名单没找到,True,0.0672622048596745,True,UET Utd Electronic Technol.AG I,UET United Electronic Technology AG,UET United Electronic Technology AG
+大名单没找到,True,0.058434543233368635,True,Chunghwa,"Chunghwa Telecom Co., Ltd.","Chunghwa Telecom Co., Ltd."
+大名单没找到,True,0.006532966154831096,False,Piermont Valley Acquisition Corp.,Capitalworks Emerging Markets Acquisition Corp,Silicon Valley Acquisition Corp.
+大名单没找到,True,0.042752881704868524,True,Costco,Costco Wholesale Corporation,Costco Wholesale Corporation
+大名单没找到,True,0.00835575405999655,False,Critical Elements Lithium CorpR,Lithium Corporation,Critical Metals Corp.
+大名单没找到,True,0.0408295383059582,False,"Contango Ore, Inc.",Contango Silver & Gold Inc.,Contango Holdings plc
+大名单没找到,True,0.0017215261267048516,False,Cavvy Energy Ltd.,Pieridae Energy Limited,Energy
+大名单没找到,True,0.03143961564242048,True,Cygnus Gold Limited,Cygnus Metals Limited,Cygnus Metals Limited
+大名单没找到,True,0.0458013642054621,True,"CHECKPOINT THER. DL-,0001",CHECKPOINT THERAPEUTICS INC,CHECKPOINT THERAPEUTICS INC
+大名单没找到,True,0.023038093496647594,False,Turnstone Resources Ltd,Davenport Resources Limited,Turnstone Biologics Corp.
+大名单没找到,True,0.009217190280940347,False,FibraHotel,"Concentradora Fibra Hotelera Mexicana, S.A. de C.V.",Fibra Shop
+大名单没找到,True,0.05829389095286782,False,Northern Bitcoin AG,Northern Data AG,Northern
+大名单没找到,True,0.015770010925676585,True,D'Ieteren S.A. Parts Sociales a,D'Ieteren Group SA/NV,D'Ieteren Group SA/NV
+大名单没找到,True,0.03847297421118705,False,Porsche AG,Dr. Ing. h.c. F. Porsche AG,Porsche Automobil Holding SE
+大名单没找到,True,0.06581469765262091,False,Discovery Mining Ltd.,Discovery Silver Corp.,Discovery Limited
+大名单没找到,True,3.943566345605576e-05,False,WithSecure Oyj,F-Secure Oyj,"Secure, Inc."
+大名单没找到,True,0.07134934708379212,False,Tobii Dynavox AB,Dynavox Group AB,Tobii AB
+大名单没找到,True,0.002078642852938717,False,Educomp Solutions Limited,eDynamics Solutions Limited,"GP Solutions, Inc."
+大名单没找到,True,0.033133274972831576,True,Eurobank S.A.,Eurobank Ergasias Services and Holdings S.A.,Eurobank Ergasias Services and Holdings S.A.
+大名单没找到,True,0.0014093045305793484,False,Renovaro Biosciences Inc.,"Enochian Biosciences, Inc.","Precision BioSciences, Inc."
+大名单没找到,True,0.01195425460308229,False,exceet Group SCA,H2APEX Group SCA,Exceed Company Ltd.
+大名单没找到,True,0.021837505351545942,True,Fischer Chemic Limited,Fischer Medical Ventures Limited,Fischer Medical Ventures Limited
+大名单没找到,True,0.02054100404507666,True,Fireweed Metals Corp.,Fireweed Zinc Ltd.,Fireweed Zinc Ltd.
+大名单没找到,True,0.06793536141204873,False,Global Energy Ventures Ltd.,Provaris Energy Ltd,"Global Resource Energy, Inc."
+大名单没找到,True,0.0020624572544028965,False,Galilee Energy Limited,GULF STREAM ENERGY LTD,Energy
+大名单没找到,True,0.03581552273236403,False,Global Consumer Public Company Limited,Madame Bioscience Public Company Limited,The Global Ltd.
+大名单没找到,True,0.028534131148765702,False,GERMAN TECH HOLDING GMBH &,SGT German Private Equity GmbH & Co. KGaA,German Green Steel and Power Limited
+大名单没找到,True,0.001424401034942585,False,Realogy Holdings Corp.,Anywhere Real Estate Inc.,"TY Holdings Co., Ltd"
+大名单没找到,True,0.45359319166891454,False,INTL BUSINESS MCHN,International Business Machines Corporation,International Business Corp
+大名单没找到,True,0.03459967624802701,True,PT Indosat Ooredoo Hutchison Tbk,PT Indosat Tbk,PT Indosat Tbk
+大名单没找到,True,0.15647569913244289,False,Star Energy Group PLC,IGas Energy plc,"Star Group, L.P."
+大名单没找到,True,0.005212311053243894,False,India Grid Trust,Indigrid Infrastruct Trst,Power Grid Corporation of India Limited
+大名单没找到,True,0.0013183486435423687,False,Jyotirgamya Enterprises Limited,Jaykay Enterprises Limited,China Enterprise Company Limited
+大名单没找到,True,0.0014066022874864965,False,KEEK Social Inc.,Personas Social Incorporated,Social Chain AG
+大名单没找到,True,0.0610946460022479,True,Kingsway Corporation,Kingsway Financial Services Inc.,Kingsway Financial Services Inc.
+大名单没找到,True,0.0052217670751231165,False,KRISHNA GVK LUXURY HOTELS LIMITED,TAJGVK Hotels & Resorts Limited,Krishna Capital & Securities Limited
+大名单没找到,True,0.013685598849324644,True,Quaker Chemical Corporation,Quaker Houghton,Quaker Houghton
+大名单没找到,True,3.464405869531816e-05,False,LianBio,LianMedical,SanBio Company Limited
+大名单没找到,True,0.043919313389137966,True,lululemon,Lululemon Athletica Inc.,Lululemon Athletica Inc.
+大名单没找到,True,0.06665899169452842,True,METACON AB,METACON AB B,METACON AB B
+大名单没找到,True,0.06665899169452842,True,Metacon,METACON AB B,METACON AB B
+大名单没找到,True,0.0016504678018715,False,Mama's Creations Inc.,"MamaMancini's Holdings, Inc.",Global Digital Creations Holdings Limited
+大名单没找到,True,0.005495662652749621,False,Velos Acquisition I Corp.,M3-Brigade Acquisition V Corp.,Global Technology Acquisition Corp. I
+大名单没找到,True,0.05186270388613106,True,MDA Ltd.,MDA Space Ltd.,MDA Space Ltd.
+大名单没找到,True,0.00786927984995959,False,"Herman Miller, Inc.",MillerKnoll Inc.,Hermana Holding ASA
+大名单没找到,True,0.0012129933377248198,False,MIRC Electronics Limited,Onida Electronics Limited,Precision Electronics Limited
+大名单没找到,True,0.05041267325384418,True,Courbet Sa,Courbet Héritage S.A.,Courbet Héritage S.A.
+大名单没找到,True,0.03816584916971793,True,Menora,Menora Mivtachim Holdings Ltd,Menora Mivtachim Holdings Ltd
+大名单没找到,True,0.03878390246007661,False,Monumental Energy Corp.,Monumental Minerals Corp.,MONUMENTAL RES
+大名单没找到,True,0.06142850149083141,True,Movinn,Movinn A/S,Movinn A/S
+大名单没找到,True,0.016801288036579973,False,MPC Oceanic Group AG,MPC Munchmeyer Petersen Capital AG,MPC Energy Solutions NV
+大名单没找到,True,0.11718147681031275,False,Netel Holding AB,Netelinfra Holding,Net Holding A.S.
+大名单没找到,True,0.0016276507679642159,False,NexTech3D.AI Corp.,NexTech AR Solutions Corp.,Ai Holdings Corporation
+大名单没找到,True,0.0016276507679642159,False,Nextech3D.AI Corporation,NexTech AR Solutions Corp.,Ai Holdings Corporation
+大名单没找到,True,0.007977447289372483,False,"Minor Hotels Europe & Americas, S.A.","NH Hotel Group, S.A.",Minor International Public Company Limited
+大名单没找到,True,0.04374482263281764,True,Nuvei Corporation,Nuvei Corporation Subordinate,Nuvei Corporation Subordinate
+大名单没找到,True,0.001003108449369956,False,RVL Pharmaceuticals plc,Osmotica Pharmaceuticals plc,"K Pharma,Inc."
+大名单没找到,True,0.005536947543347107,False,Olive Resource Capital Inc.,Norvista Capital Corporation,Resource Capital Gold Corp.
+大名单没找到,True,0.01092805108275456,True,Powszechna K.O.(PKO)Bk Polski I,Powszechna Kasa Oszczednosci Bank Polski Spolka Akcyjna,Powszechna Kasa Oszczednosci Bank Polski Spolka Akcyjna
+大名单没找到,True,0.06641446307993834,True,PCBL Limited,PCBL Chemical Limited,PCBL Chemical Limited
+大名单没找到,True,0.017452682298869704,False,"PENN Entertainment, Inc.","Penn National Gaming, Inc.","Penn Bancshares, Inc."
+大名单没找到,True,0.0015075484904787594,False,Trucknet Enterprise Ltd,Pika Tech Enterprise Ltd,Enterprise International Limited
+大名单没找到,True,0.026761015404610032,True,Piraeus Bank S.A.,Piraeus Financial Holdings S.A.,Piraeus Financial Holdings S.A.
+大名单没找到,True,0.0222079178560221,True,PeakBirch Logic Inc.,PeakBirch Commerce Inc.,PeakBirch Commerce Inc.
+大名单没找到,True,0.011723955180943168,False,Skydance Corporation,Paramount Skydance Corporation,Sky Industries Limited
+大名单没找到,True,0.05677093216562115,False,Quantum eMotion Corp.,Quantum Numbers Corp.,Quantum Corporation
+大名单没找到,True,0.013692791847022294,True,RWE AG Nam.-Aktien (Sp.ADRs) 1,RWE Aktiengesellschaft,RWE Aktiengesellschaft
+大名单没找到,True,0.0020013771751312666,False,Cia Saneam. Bs. Est.So PauloReg,Companhia de Saneamento Basico do Estado de Sao Paulo - SABESP,Cia de Ferro Ligas da Bahia - FERBASA
+大名单没找到,True,0.018005491775260132,False,"Shoe Carnival, Inc.",Shoe Station Group Inc.,Shoe Zone plc
+大名单没找到,True,0.0019628407344194597,False,Viyash Scientific Limited,Sequent Scientific Limited,"Scientific Industries, Inc."
+大名单没找到,True,0.07710468520957846,False,Sharp India Limited,Sharpline Broadcast Limited,Sharp Corporation
+大名单没找到,True,0.03075886009172621,True,Shukra Medtech Limited,Shukra Pharmaceuticals Limited,Shukra Pharmaceuticals Limited
+大名单没找到,True,0.015589931820179648,False,Silver Wheaton Corp.,Wheaton Precious Metals Corp,"Silver Life Co., Ltd."
+大名单没找到,True,0.036933590467508534,False,Sparc AI,Sparc Al Inc,Sparc Technologies Limited
+大名单没找到,True,0.0018090205432140306,False,Starling Oncology Inc.,The Oncology Institute Inc.,Oncology Pharma Inc.
+大名单没找到,True,0.016690704346560458,True,Swarnsarita Gems Limited,Swarnsarita Jewels India Limited,Swarnsarita Jewels India Limited
+大名单没找到,True,0.03524878152779791,True,Tamboli Capital Limited,Tamboli Industries Limited,Tamboli Industries Limited
+大名单没找到,True,0.03191160426799989,True,Tips Music Limited,Tips Industries Limited,Tips Industries Limited
+大名单没找到,True,0.0023579516708846253,False,"Tonogold Resources, Inc.",Uranium American Resources Inc.,RES
+大名单没找到,True,0.001162641670177662,False,Tanzanian Gold Corporation,TRX Gold Corporation,New Gold Inc.
+大名单没找到,True,0.012335991907675191,False,U.P. Hotels Ltd.,U P Hotels Limited,UP Fintech Holding Limited
+大名单没找到,True,0.029483777476023876,True,Woodside Petroleum Ltd,Woodside Energy Group Ltd,Woodside Energy Group Ltd
+大名单没找到,True,0.050463357046989156,False,World Kinect Corporation,World Fuel Services Corporation,"World Co., Ltd."
