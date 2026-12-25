@@ -1,164 +1,172 @@
-# 求职邮件识别（job-mail-tracker）
+# Job Application Email Tracker (job-mail-tracker)
 
-投了很多简历以后，邮件太多，看不过来：哪家回复了？哪家要做测评？哪家已经拒了？
+English | [中文](README.zh-CN.md)
 
-这个工具读你导出的邮箱，自动整理成一张申请表：每个申请走到了哪一步，哪个渠道回应多，哪些很久没有消息。
+After sending many applications, there is too much email to follow. Which company replied? Which one wants you to take a test? Which one has already said no?
 
-- 全部在自己的电脑上运行，邮件不会发到任何地方。
-- 中文、英文邮件都能看。
-- 有把握的自动记录，没把握的请你点一下确认，不会偷偷猜。
+This tool reads your exported mailbox and builds an application table: which stage each application has reached, which channel gets more replies, and which ones have gone quiet.
 
-![待确认页面：左边是邮件，黄色是模型最看重的一句；右边选类别和申请](docs/images/review.png)
+- It runs entirely on your own computer. No email is sent anywhere.
+- It reads both Chinese and English emails.
+- When it is confident, it records the result. When it is not, it asks you to confirm with a click. It never guesses silently.
 
-## 结果
+![Review page](docs/images/review.png)
 
-| 考什么 | 我的方法 | 简单做法 |
+*The review page: the email on the left (the highlighted sentence is the one the model weighed most), and the category and application choices on the right. The interface is in Chinese.*
+
+## Results
+
+| What is tested | My method | Simple method |
 |---|---|---|
-| 5 个演示邮箱从头到尾：181 个申请的状态 | 自动记录 247 封，全部正确；人再确认 141 封以后，181 个状态全部正确 | 75 个正确（关键词规则 + 公司名完全一样） |
-| 同一家公司的不同写法（真实上市公司名） | 自动认出 78.6%，回答里 98.3% 是对的 | 认出 20.9%（去掉标点、Inc、Ltd） |
-| 邮件是哪一类（见下面四份考卷） | 自动处理 4,982 封，对 4,975 封 | |
+| 5 demo mailboxes from start to end: the status of 181 applications | 247 emails recorded automatically, all correct; after a person confirms 141 more, all 181 statuses are correct | 75 correct (keyword rules + exactly the same company name) |
+| Different spellings of the same company (real listed company names) | Recognises 78.6% automatically; 98.3% of its answers are correct | Recognises 20.9% (after removing punctuation, Inc, Ltd) |
+| Which kind of email it is (the four test sets below) | Handles 4,982 automatically and gets 4,975 right | |
 
-演示邮箱里的人、公司和邮件都是编的，比真实邮箱整齐。真实邮箱里，要人确认的会更多。
+The people, companies and emails in the demo mailboxes are made up and tidier than real ones. With real mail, more will need a person to confirm.
 
-### 四份考卷
+### Four test sets
 
-模型把邮件分成 6 类：已投递、笔试/测评、面试、录用、被拒、其他。四份考卷都没有参加训练，也没有用来调参数。
+The model sorts emails into 6 kinds: applied, written test or assessment, interview, offer, rejected, other. None of the four test sets was used for training or tuning.
 
-| 考卷 | 全部的邮件 | 有把握，自动处理的 | 其中正确 |
+| Test set | All emails | Handled automatically (confident) | Of those, correct |
 |---|---|---|---|
-| A：144 封专门编写的，中英文各一半，不用常见的套话 | 对 75.7%（95% 范围 68% 到 82%） | 47 | 43 |
-| B：54 封真实的招聘邮件（53 封是拒信），一位求职者公开的 | 对 51 封 | 45 | 44 |
-| C：5,000 封真实的普通邮件 | 误报 24 封 | 4,801 | 4,799 |
-| D：130 封，9 个开源项目的作者写的测试邮件 | 对 93.8%（95% 范围 88% 到 97%） | 89 | 89 |
+| A: 144 emails written for this test, half Chinese and half English, avoiding stock phrases | 75.7% correct (95% range 68% to 82%) | 47 | 43 |
+| B: 54 real recruiting emails (53 rejections), published by a job seeker | 51 correct | 45 | 44 |
+| C: 5,000 real ordinary emails | 24 false alarms | 4,801 | 4,799 |
+| D: 130 test emails written by the authors of 9 open-source projects | 93.8% correct (95% range 88% to 97%) | 89 | 89 |
 
-和其他方法比较：
+Compared with other methods:
 
-| 方法 | A 正确率 | B 认对 | C 误报 | D 正确率 |
+| Method | A accuracy | B correct | C false alarms | D accuracy |
 |---|---|---|---|---|
-| 只用关键词规则 | 33.3% | 38 / 54 | 408 | 87.7% |
-| TF-IDF + 逻辑回归 | 62.5% | 52 / 54 | 0 | 95.4% |
-| 句子向量，只看整封 | 75.7% | 49 / 54 | 30 | 94.6% |
-| 句子向量，只看逐句 | 70.8% | 50 / 54 | 80 | 80.8% |
-| **句子向量，两种取平均（最终版）** | **75.7%** | **51 / 54** | **24** | **93.8%** |
+| Keyword rules only | 33.3% | 38 / 54 | 408 | 87.7% |
+| TF-IDF + logistic regression | 62.5% | 52 / 54 | 0 | 95.4% |
+| Sentence embeddings, whole email only | 75.7% | 49 / 54 | 30 | 94.6% |
+| Sentence embeddings, sentence by sentence only | 70.8% | 50 / 54 | 80 | 80.8% |
+| **Sentence embeddings, average of both (final)** | **75.7%** | **51 / 54** | **24** | **93.8%** |
 
-怎么看这张表：B、C、D 用词比较固定，看词就够了，TF-IDF 也很好。A 故意换了说法（比如“这次就不继续往下走了”），这时句子向量好很多。“只看整封”和最终版差不多，最终版的好处是能告诉人“我看重的是哪一句”。
+How to read this table: B, C and D use fairly fixed wording, so looking at words is enough and TF-IDF does well. A deliberately says things differently (for example, "we won't be taking things further this time"), and there sentence embeddings are much better. "Whole email only" is close to the final version; the advantage of the final version is that it can tell you which sentence it relied on.
 
-## 怎么用
+## How to use
 
-需要 Python 3.12 或 3.13。
+You need Python 3.12 or 3.13.
 
 ```bash
 python3.12 -m venv .venv
-source .venv/bin/activate              # Windows：.venv\Scripts\activate
+source .venv/bin/activate              # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-python scripts/get_model.py            # 下载句子向量模型（82 MB，解压后 118 MB），只需要一次
+python scripts/get_model.py            # download the sentence embedding model (82 MB, 118 MB unpacked), only once
 
-python -m jobmail demo                 # 建一个演示用的数据库
-python -m jobmail web                  # 打开 http://127.0.0.1:8000
+python -m jobmail demo                 # build a demo database
+python -m jobmail web                  # open http://127.0.0.1:8000
 ```
 
-用自己的邮件：
+The web pages and command line messages are in Chinese.
 
-1. 打开 [Google Takeout](https://takeout.google.com)，只选 Gmail，导出，得到一个 `.mbox` 文件。
-2. 准备一张申请表 CSV（可以没有）。第一行写列名：公司、岗位、投递日期、渠道、链接、备注。
-3. 导入，然后打开网页确认：
+With your own email:
+
+1. Open [Google Takeout](https://takeout.google.com), select only Gmail and export. You get an `.mbox` file.
+2. Prepare a CSV of your applications (optional). The first row holds the column names: `company, role, date applied, channel, url, notes`. Chinese column names also work.
+3. Import, then open the web page to confirm:
 
 ```bash
-python -m jobmail --db my.db table 申请表.csv
-python -m jobmail --db my.db mail 邮件.mbox
+python -m jobmail --db my.db table applications.csv
+python -m jobmail --db my.db mail mail.mbox
 python -m jobmail --db my.db web
 ```
 
-同一个文件可以导入很多次，重复的会跳过。其他命令看 `python -m jobmail --help`。
+You can import the same file many times; duplicates are skipped. For other commands, see `python -m jobmail --help`.
 
-![漏斗页面](docs/images/funnel.png)
+![Funnel page](docs/images/funnel.png)
 
-## 怎么做的
+*The funnel page: how far applications got, how long replies take, and which channel gets more replies.*
+
+## How it works
 
 ```mermaid
 flowchart LR
-  A[邮箱文件<br>mbox / eml] --> B[清洗<br>去签名、引用、页脚]
-  B --> C[第一关<br>是不是求职进展]
-  C -->|不是| X[忽略]
-  C -->|是| D[第二关<br>是哪一种进展]
-  D --> E[找公司和岗位<br>几个地方投票]
-  E --> F[对应到申请表<br>不同写法、中英文]
-  F -->|有把握| G[(事件表<br>只增加，不修改)]
-  F -->|没把握| H[请人确认]
+  A[Mailbox files<br>mbox / eml] --> B[Cleaning<br>remove signatures, quotes, footers]
+  B --> C[Step 1<br>is it about an application?]
+  C -->|no| X[Ignore]
+  C -->|yes| D[Step 2<br>what kind of update?]
+  D --> E[Find company and role<br>several places vote]
+  E --> F[Match to the application table<br>spellings, Chinese and English]
+  F -->|confident| G[(Event table<br>append only)]
+  F -->|not sure| H[Ask a person]
   H --> G
-  H -->|公司的新写法| F
-  G --> I[状态、漏斗、分析<br>都用 SQL 算出来]
+  H -->|new spelling of a company| F
+  G --> I[Status, funnel, analysis<br>all computed with SQL]
 ```
 
-| 问题 | 做法 | 为什么 |
+| Question | Approach | Why |
 |---|---|---|
-| 怎么理解邮件的意思 | 多语言句子向量（multilingual-e5-small）+ 逻辑回归 | 大模型不用训练，只训练最后很小的一层（29 KB）。569 封练习邮件就够用，普通电脑不需要显卡，一封短邮件约 20 毫秒 |
-| 一封长邮件里，重要的只有一句 | 整封看一遍，每句再看一遍，两个结果取平均 | 只看整封，客气话会盖住重点；只看逐句，容易乱报 |
-| 求职进展很少，普通邮件很多 | 分两关：先问“是不是”，再问“是哪一种” | 两个问题的难度和数据量都不一样，分开训练更容易 |
-| 什么时候可以自动处理 | 用交叉验证找一个门槛，让自动处理的部分至少 97% 正确 | 记错比多问一句更麻烦 |
-| 公司名有很多写法 | 清洗后缀 → 用少见的词找候选 → 逻辑回归打分。中英文用一张 237 家的对照表 | 直接比较字符串，只能认出五分之一 |
-| 邮件会晚到、重复、记错 | 只存“发生过什么事”，状态由 SQL 视图算出来 | 晚到的“已收到申请”不会把“面试”改回去；撤销也不会丢历史 |
+| How to understand what an email means | Multilingual sentence embeddings (multilingual-e5-small) + logistic regression | The large model is not trained; only a tiny last layer (29 KB) is. 569 practice emails are enough, no graphics card is needed, and a short email takes about 20 ms |
+| Only one sentence matters in a long email | Read the whole email once and each sentence once, then average the two | With the whole email only, polite phrases hide the point; with single sentences only, there are too many false alarms |
+| Few emails are about applications, many are ordinary | Two steps: first "is it?", then "which kind?" | The two questions differ in difficulty and amount of data, so training them separately is easier |
+| When to act automatically | Cross-validation finds a threshold so that the automatic part is at least 97% correct | A wrong record is worse than one more question |
+| Company names have many spellings | Remove suffixes → find candidates by rare words → score with logistic regression. Chinese and English names are linked by a table of 237 companies | Comparing strings directly recognises only one in five |
+| Email can arrive late, twice, or be recorded wrongly | Store only "what happened"; status is computed by SQL views | A late "we received your application" does not move "interview" back, and undo keeps the history |
 
-## 改了三版
+## Three versions
 
-| | 做法 | A 正确率 | B 认对 | C 误报 |
+| | Approach | A accuracy | B correct | C false alarms |
 |---|---|---|---|---|
-| 第一版 | 用模板拼出 7,200 封练习邮件 + TF-IDF | 31.3% | 40 | 18 |
-| 第二版 | 480 封一封一封写的练习邮件 + 句子向量 | 80.6% | 45 | 99 |
-| 第三版 | 又加了 89 封：又长又客气的、容易弄混的 | 75.7% | 51 | 24 |
+| Version 1 | 7,200 practice emails built from templates + TF-IDF | 31.3% | 40 | 18 |
+| Version 2 | 480 practice emails written one by one + sentence embeddings | 80.6% | 45 | 99 |
+| Version 3 | 89 more added: long and polite ones, and ones that are easy to confuse | 75.7% | 51 | 24 |
 
-- **第一版失败的原因：** 模板只有几十种说法。交叉验证说有 93% 正确，换成没见过的说法就只剩 31%，而且模型还很自信。教训：练习题和考试题太像的时候，分数不能相信。
-- **第三版的 A 变低了，为什么还用它？** 差 7 封，在误差范围里面。B 和 C 是真实的邮件，更重要：认出的拒信更多，误报从 99 封变成 24 封。
-- 第二版考完以后，我看过 B 里单数编号的错题，才知道要加哪种练习。所以 B 的 54 封里，只有 27 封算真正没看过，第三版对了 24 封。第二版认错的 9 封里，有 3 封是数据本身的问题（1 封其实是“已收到申请”，2 封没有解码），后来改正了。
+- **Why version 1 failed:** the templates had only a few dozen ways of saying things. Cross-validation said 93% correct, but on wording it had not seen it got only 31%, and it was still very confident. Lesson: when practice questions are too similar to exam questions, do not trust the score.
+- **Version 3 scores lower on A, so why keep it?** The difference is 7 emails, within the margin of error. B and C are real mail and matter more: more rejections are recognised, and false alarms dropped from 99 to 24.
+- After version 2 was tested, I looked at the wrong answers with odd numbers in B to learn which practice emails to add. So only 27 of the 54 emails in B were truly unseen, and version 3 got 24 of them right. Of the 9 that version 2 got wrong, 3 were problems in the data itself (1 was really "application received" and 2 were not decoded), which I corrected later.
 
-## 不足
+## Limitations
 
-- 练习邮件是专门编写的，不是真实的。A 和练习邮件是同一个作者，所以 B、C、D 更可信。
-- 有把握的部分只占求职邮件的一半左右，其余要人点一下。确认过的邮件会存下来，积累多了可以重新训练：`python -m jobmail train`。
-- 中文的真实招聘邮件没有公开数据，中文只在 A 和 D 里考过（A 对 80.6%，D 对 85.7%）。
-- 找公司名：A 对 96/120，B 对 49/54，D 对 85/94。A 第一次考只有 60/120，后来在练习邮件上改进了规则（没有看 A 的错题）。邮件里没有写公司时，15 封里有 6 封猜错了，这些会请人确认。
-- 找岗位名：A 对 41/59，B 对 40/44。
+- The practice emails were written for this project and are not real. A and the practice emails have the same author, so B, C and D are more trustworthy.
+- The confident part covers only about half of application emails; the rest need one click. Confirmed emails are saved, and once enough have built up you can retrain: `python -m jobmail train`.
+- There is no public data of real Chinese recruiting emails, so Chinese was tested only in A and D (80.6% on A, 85.7% on D).
+- Finding the company name: 96/120 on A, 49/54 on B, 85/94 on D. The first run on A got only 60/120; I then improved the rules using the practice emails (without looking at the wrong answers in A). When an email does not name the company, 6 of 15 guesses were wrong; these are sent to a person to confirm.
+- Finding the role name: 41/59 on A, 40/44 on B.
 
-## 自己跑一遍考试
+## Run the tests yourself
 
 ```bash
 pip install -r requirements-dev.txt
-python scripts/get_data.py             # 下载公开数据，约 29 MB
-python -m pytest                       # 139 个测试
+python scripts/get_data.py             # download public data, about 29 MB
+python -m pytest                       # 139 tests
 python benchmarks/company_benchmark.py
-python benchmarks/email_benchmark.py   # 加上 --train 会先重新训练
+python benchmarks/email_benchmark.py   # add --train to retrain first
 python benchmarks/extract_benchmark.py
 python benchmarks/end_to_end.py
 ```
 
-结果保存在 `results/`。
+Results are saved in `results/`.
 
-## 文件
+## Files
 
 ```
-jobmail/            程序
-  mailbox.py        读 mbox 和 eml
-  text.py           清洗、断句
-  encoder.py        句子向量（onnxruntime，不需要 PyTorch）
-  classifier.py     两关的分类模型
-  train.py          训练和找门槛
-  extract.py        找公司和岗位
-  company.py        公司名匹配
-  linker.py         这封邮件是哪个申请
-  tracker.py        总流程
-  schema.sql        表、视图、触发器
-  analytics.sql     漏斗等分析
-  web.py            网页
-data/practice/      569 封练习邮件
-benchmarks/         考试
+jobmail/            the program
+  mailbox.py        reads mbox and eml
+  text.py           cleaning, sentence splitting
+  encoder.py        sentence embeddings (onnxruntime, no PyTorch needed)
+  classifier.py     the two-step classification model
+  train.py          training and finding the threshold
+  extract.py        finds company and role
+  company.py        company name matching
+  linker.py         which application an email belongs to
+  tracker.py        the overall flow
+  schema.sql        tables, views, triggers
+  analytics.sql     funnel and other analysis
+  web.py            web pages
+data/practice/      569 practice emails
+benchmarks/         tests
 ```
 
-## 来源
+## Credits
 
-- 想法来自 [viviannnl/job-tracker](https://github.com/viviannnl/job-tracker)（自动整理求职邮件）。代码是自己写的，没有使用它的代码。
-- 句子向量模型：[intfloat/multilingual-e5-small](https://huggingface.co/intfloat/multilingual-e5-small)（MIT）。
-- 上市公司名单：[FinanceDatabase](https://github.com/JerBouma/FinanceDatabase)（MIT）。
-- 普通邮件：[Enron 公开邮件](https://github.com/MWiechmann/enron_spam_data)。真实拒信：[HvyD/Rejection-Letter-Analysis](https://github.com/HvyD/Rejection-Letter-Analysis)。这两份只在运行脚本时下载，没有放进仓库。
-- 考卷 D 来自 9 个 MIT 许可的开源项目，每一封都写了出处：`benchmarks/data/external_emails.jsonl`。
+- The idea comes from [viviannnl/job-tracker](https://github.com/viviannnl/job-tracker) (organising job emails automatically). I wrote my own code and used none of theirs.
+- Sentence embedding model: [intfloat/multilingual-e5-small](https://huggingface.co/intfloat/multilingual-e5-small) (MIT).
+- List of listed companies: [FinanceDatabase](https://github.com/JerBouma/FinanceDatabase) (MIT).
+- Ordinary email: [the public Enron email](https://github.com/MWiechmann/enron_spam_data). Real rejection letters: [HvyD/Rejection-Letter-Analysis](https://github.com/HvyD/Rejection-Letter-Analysis). Both are downloaded only when the script runs and are not in this repository.
+- Test set D comes from 9 open-source projects under the MIT license, and every email states its source: `benchmarks/data/external_emails.jsonl`.
 
-许可：MIT
+License: MIT
